@@ -1,0 +1,125 @@
+{
+  "schema": "https://mahtabsoin.com/value-flows/model.json",
+  "title": "Where Value Flows: Interactive Two-Wave AI & Robotics Economic Model",
+  "version": "1.0.0",
+  "published": "2026-12-14",
+  "lastUpdated": "2026-12-14",
+  "author": {
+    "name": "Mahtab Soin",
+    "url": "https://mahtabsoin.com"
+  },
+  "builtWith": {
+    "name": "Neon",
+    "role": "Interactive modeling, economic audit & motion explainer engineering"
+  },
+  "license": "CC-BY-4.0",
+  "canonicalUrl": "https://mahtabsoin.com/value-flows",
+  "repositoryUrl": "https://github.com/mahtabsoin/where-value-flows",
+  "howToCite": {
+    "apa": "Soin, M. (2026). Where Value Flows: Interactive Two-Wave AI & Robotics Economic Model (v1.0.0) [Interactive Model]. https://mahtabsoin.com/value-flows",
+    "inline": "Mahtab Soin, 'Where Value Flows' (v1.0.0, Dec 2026), mahtabsoin.com/value-flows",
+    "bibtex": "@misc{soin2026wherevalueflows,\n  author = {Soin, Mahtab},\n  title = {Where Value Flows: Interactive Two-Wave AI \\& Robotics Economic Model},\n  year = {2026},\n  month = dec,\n  version = {1.0.0},\n  howpublished = {\\url{https://mahtabsoin.com/value-flows}},\n  note = {Built with Neon; open-source solver and invariant suite at https://github.com/mahtabsoin/where-value-flows}\n}"
+  },
+  "forAgents": {
+    "purpose": "Interactive structural thought-model isolating pure Wave 1 (Knowledge AI) + Wave 2 (Embodied Robotics) shifts on a constant 2026 global macroeconomic baseline ($128.0T nominal GDP, 3.55B workers). Designed for scenario stress-testing rather than point forecasting.",
+    "browserApi": "window.VALUE_FLOWS_MODEL exposes { version, baseline, presets, computeEconomy(params, t), getState(), setPreset(key), setYear(year) }.",
+    "urlStateParams": "Supports ?act=0..4&yr=2026..2036&preset=friction|consensus|surge or custom parameters (&alpha=0.64&rho=0.50&phi=0.35&ronset=0.28&epsilon=1.15&beta=0.55&gamma=0.09&delta=0.45&sigma=0.78).",
+    "verificationCommand": "node tests/invariants.mjs",
+    "hardInvariants": [
+      "t=0 exact baseline: nominalGDP === 128.00, realGDP === 128.00, frictionalGap === 0",
+      "Sector conservation: sum(sectorsNow.val) === nominalGDP",
+      "Regional conservation: sum(regions.newGDP) === nominalGDP",
+      "Dual-consumer conservation: humanNeeds + humanMeaning + agentMetabolic + agentObjective === nominalGDP",
+      "Labor conservation: primary + secondary + tertiary + quaternary + quinary + gap === 3550 (monotonic Primary & Secondary)",
+      "Surplus identity: realGDP - nominalGDP === unpricedSurplus === cogUnpriced + roboUnpriced"
+    ]
+  },
+  "baseline2026": {
+    "year": 2026,
+    "nominalGdpTrillionsUsd": 128.0,
+    "globalLaborMillions": 3550,
+    "sources": [
+      {
+        "domain": "Global & Regional Nominal GDP",
+        "source": "IMF World Economic Outlook (Oct 2026)",
+        "anchor": "$128.0T global nominal GDP ($74.23T Advanced, $53.77T Emerging; US $32.64T, EU $22.81T, China $21.55T, Japan $4.34T, UK $4.27T)"
+      },
+      {
+        "domain": "Global Employment & Sector Split",
+        "source": "ILO & World Bank WDI (2025/2026)",
+        "anchor": "3.55B global workers (Agriculture 26.1% / ~916M, Industry 23.7%, Services 50.2%)"
+      },
+      {
+        "domain": "Data-Center Electricity & AI Capex",
+        "source": "IEA World Energy Outlook (Nov 2026)",
+        "anchor": "485 TWh data-center power (2025) doubling toward ~950–1,000 TWh by 2030; ~$4.0T cumulative capex by 2030"
+      },
+      {
+        "domain": "Industrial & Service Robotics",
+        "source": "IFR World Robotics 2026 (Sep 2026)",
+        "anchor": "5.08M operational industrial robots (+9%), 603,307 installed in 2025 (+11%), China 59% of installs, Asia 76%"
+      },
+      {
+        "domain": "Humanoid Robotics Ramp",
+        "source": "Goldman Sachs Physical AI Report (Aug 31, 2026)",
+        "anchor": "75,000 units (2026) -> 890,000/yr (2030) -> 6.5M/yr (2035); ASP falling $41.8k -> $30.8k -> $21.3k"
+      },
+      {
+        "domain": "AI Exposure & Preparedness",
+        "source": "IMF AI Preparedness Index (AIPI)",
+        "anchor": "~40% global job exposure (60% Advanced, 40% Emerging, 26% Low-Income); AIPI averages 0.68 / 0.46 / 0.32"
+      }
+    ],
+    "sectors": [
+      { "id": "primary", "name": "Primary", "sub": "Matter & Energy", "gdpT": 10.0, "laborM": 975 },
+      { "id": "secondary", "name": "Secondary", "sub": "Industry & Silicon", "gdpT": 27.6, "laborM": 790 },
+      { "id": "tertiary", "name": "Tertiary", "sub": "Services & Care", "gdpT": 42.0, "laborM": 1185 },
+      { "id": "quaternary", "name": "Quaternary", "sub": "Knowledge & Symbols", "gdpT": 33.5, "laborM": 462 },
+      { "id": "quinary", "name": "Quinary", "sub": "Meaning & Trust", "gdpT": 14.9, "laborM": 138 }
+    ],
+    "knowledgeSwathes": [
+      { "id": "admin", "name": "Routine Info, Ops & Admin", "gdpT": 6.8, "laborM": 145, "exposure": 0.85, "jevons": 0.55, "moat": 0.14 },
+      { "id": "finance_legal", "name": "Finance, Legal & Compliance", "gdpT": 8.4, "laborM": 78, "exposure": 0.66, "jevons": 0.92, "moat": 0.56 },
+      { "id": "software", "name": "Software, Data & Systems", "gdpT": 5.9, "laborM": 52, "exposure": 0.76, "jevons": 1.65, "moat": 0.36 },
+      { "id": "rd_science", "name": "R&D, Engineering & Discovery", "gdpT": 4.9, "laborM": 48, "exposure": 0.50, "jevons": 1.80, "moat": 0.74 },
+      { "id": "creative", "name": "Media, Marketing & Design", "gdpT": 3.8, "laborM": 64, "exposure": 0.68, "jevons": 1.08, "moat": 0.34 },
+      { "id": "mgmt_sales", "name": "Coordination, Sales & Advice", "gdpT": 3.7, "laborM": 75, "exposure": 0.54, "jevons": 1.02, "moat": 0.60 }
+    ],
+    "regions": [
+      { "id": "na", "name": "North America", "gdpT": 35.0, "aipi": 0.77, "knowledgeShare": 0.36, "computeCap": 0.44, "resourceEndow": 0.24, "roboLead": 0.28, "bpoExport": -0.05, "demoAge": 0.62 },
+      { "id": "eu", "name": "Europe (EU, UK, EFTA)", "gdpT": 30.4, "aipi": 0.71, "knowledgeShare": 0.31, "computeCap": 0.14, "resourceEndow": 0.12, "roboLead": 0.16, "bpoExport": 0.08, "demoAge": 0.84 },
+      { "id": "ea", "name": "East Asia", "gdpT": 29.2, "aipi": 0.66, "knowledgeShare": 0.24, "computeCap": 0.30, "resourceEndow": 0.14, "roboLead": 0.50, "bpoExport": 0.02, "demoAge": 0.88 },
+      { "id": "ssea", "name": "South & SE Asia + Oceania", "gdpT": 12.6, "aipi": 0.45, "knowledgeShare": 0.19, "computeCap": 0.05, "resourceEndow": 0.16, "roboLead": 0.04, "bpoExport": 0.34, "demoAge": 0.32 },
+      { "id": "mena", "name": "MENA & Eurasia", "gdpT": 10.2, "aipi": 0.48, "knowledgeShare": 0.15, "computeCap": 0.05, "resourceEndow": 0.34, "roboLead": 0.01, "bpoExport": 0.04, "demoAge": 0.42 },
+      { "id": "latam", "name": "Latin America", "gdpT": 7.6, "aipi": 0.46, "knowledgeShare": 0.16, "computeCap": 0.02, "resourceEndow": 0.30, "roboLead": 0.01, "bpoExport": 0.14, "demoAge": 0.44 },
+      { "id": "ssa", "name": "Sub-Saharan Africa", "gdpT": 3.0, "aipi": 0.32, "knowledgeShare": 0.08, "computeCap": 0.00, "resourceEndow": 0.28, "roboLead": 0.00, "bpoExport": 0.05, "demoAge": 0.14 }
+    ]
+  },
+  "scenarios": {
+    "friction": {
+      "label": "Friction & Rentier Risk",
+      "spectrumPosition": 0,
+      "params": { "alpha": 0.64, "rho": 0.48, "phi": 0.55, "ronset": 0.36, "epsilon": 0.85, "beta": 0.78, "gamma": 0.12, "delta": 0.15, "sigma": 0.42 },
+      "outputs2036": { "nominalGdpT": 148.7, "realGdpT": 158.9, "realLiftPct": 24.2, "unpricedSurplusT": 10.2, "adjustmentGap2031M": 148, "adjustmentGap2036M": 159, "machineSpendSharePct": 12.4, "robotFleetM": 22.1 }
+    },
+    "consensus": {
+      "label": "Sober Consensus",
+      "spectrumPosition": 50,
+      "params": { "alpha": 0.64, "rho": 0.50, "phi": 0.35, "ronset": 0.28, "epsilon": 1.15, "beta": 0.55, "gamma": 0.09, "delta": 0.45, "sigma": 0.78 },
+      "outputs2036": { "nominalGdpT": 158.3, "realGdpT": 174.2, "realLiftPct": 36.1, "unpricedSurplusT": 15.9, "adjustmentGap2031M": 175, "adjustmentGap2036M": 77, "machineSpendSharePct": 10.8, "robotFleetM": 24.0 }
+    },
+    "surge": {
+      "label": "Transformative Surge",
+      "spectrumPosition": 100,
+      "params": { "alpha": 0.82, "rho": 0.78, "phi": 0.12, "ronset": 0.12, "epsilon": 1.50, "beta": 0.45, "gamma": 0.16, "delta": 0.55, "sigma": 0.76 },
+      "outputs2036": { "nominalGdpT": 184.2, "realGdpT": 217.8, "realLiftPct": 70.2, "unpricedSurplusT": 33.6, "adjustmentGap2031M": 328, "adjustmentGap2036M": 137, "machineSpendSharePct": 20.2, "robotFleetM": 34.8 }
+    }
+  },
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "notes": "Initial audited release: 5-chapter interactive two-wave AI + Robotics explainer calibrated to Oct/Nov 2026 IMF, ILO, IEA, IFR & Goldman Sachs baselines, passing 121/121 mathematical conservation invariant checks."
+    }
+  ]
+}
