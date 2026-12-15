@@ -1063,11 +1063,11 @@
       </div>
 
       <div class="kpi-strip">
-        <div class="kpi" tabindex="0" data-tip="Total spending measured in dollars actually charged (constant 2026 baseline). When AI &amp; robotics crush unit prices, nominal GDP rises more slowly than real output delivered.">
+        <div class="kpi" tabindex="0" data-tip="Total spending in constant 2026 dollars (excluding inflation and ~3%/yr background growth so you see the pure AI + robotics shift). When AI &amp; robotics crush prices, nominal GDP rises more slowly than real output.">
           <span class="kpi-label"><span class="tip-term">Nominal</span></span>
           <span id="kpi-nominal" class="kpi-val mono">$128.0T</span>
         </div>
-        <div class="kpi" tabindex="0" data-tip="Quality-adjusted real output in 2026 dollars, includes the 'unpriced deflationary dividend' of abundant software, diagnostics, tutoring, and automated goods.">
+        <div class="kpi" tabindex="0" data-tip="Actual value delivered in constant 2026 dollars (excluding inflation and normal background growth). Adds the unpriced everyday benefits when AI and robots make goods and services drastically cheaper.">
           <span class="kpi-label"><span class="tip-term">Real Output</span></span>
           <span id="kpi-real" class="kpi-val mono">$128.0T</span>
         </div>
@@ -1079,7 +1079,7 @@
           <span class="kpi-label"><span class="tip-term">Robot Fleet</span></span>
           <span id="kpi-robots" class="kpi-val mono" style="color:#8EA842">5.2M</span>
         </div>
-        <div class="kpi" tabindex="0" data-tip="Workers actively transitioning between displaced cognitive/physical roles and newly reabsorbed roles in care, orchestration, and meaning (the Productivity J-Curve trough).">
+        <div class="kpi" tabindex="0" data-tip="Human workers (out of today's fixed 3.55B baseline workforce) currently transitioning between automated roles and newly opened roles in care, AI oversight, and meaning.">
           <span class="kpi-label"><span class="tip-term">Adjust. Gap</span></span>
           <span id="kpi-gap" class="kpi-val mono" style="color:#D99B26">0M</span>
         </div>
@@ -1281,11 +1281,12 @@
             </ul>
           </div>
           <div class="ecard">
-            <span class="ecard-tag" style="color:var(--sens-consensus)">What Is Modelled (Not a Crystal Ball)</span>
+            <span class="ecard-tag" style="color:var(--sens-consensus)">Held Constant By Design (Not a Crystal Ball)</span>
             <ul>
-              <li>Everything from 2027 to 2036 is a <strong>thought-tool</strong> isolating pure AI and robotics shifts on top of today’s economy, not a prediction of inflation, wars, or recessions.</li>
-              <li>Speed of adoption, regulation, retraining, and how broadly gains get shared are all <strong>interactive levers</strong> you can challenge in <strong>Tune Model</strong>.</li>
-              <li>Under the hood, the math is checked automatically so <span class="tip-term" tabindex="0" data-tip="Verified across 121 scenario-year stress tests via node tests/invariants.mjs: sector totals, regional totals, buyer quadrants, 3.55B workers, and Real minus Nominal = Unpriced Surplus all balance to zero error.">every dollar and every worker adds up cleanly</span> with zero missing pieces.</li>
+              <li><strong>Constant 2026 dollars:</strong> Excludes inflation and normal ~3%/yr background growth so you see the pure AI and robotics shift.</li>
+              <li><strong>Fixed 3.55B human workforce:</strong> Holds global human headcount at 2026 levels (no population growth mixed in). Software AI agents and physical robots are tracked separately on top of human workers.</li>
+              <li><strong>Fixed 2026 starting readiness &amp; no black swans:</strong> Starting regional readiness (IMF AIPI) stays anchored to 2026, and major shocks like world wars or pandemics are intentionally excluded.</li>
+              <li><strong>Interactive &amp; audited:</strong> Every adoption, regulation, and sharing lever is tunable, and <span class="tip-term" tabindex="0" data-tip="Verified across 121 scenario-year stress tests via node tests/invariants.mjs: sector totals, regional totals, buyer quadrants, 3.55B human workers, and Real minus Nominal = Unpriced Surplus all balance to zero error.">every dollar and human worker adds up cleanly</span> with zero missing pieces.</li>
             </ul>
           </div>
         </div>
@@ -1908,13 +1909,13 @@
         const qPct = ((econ.labor.quaternary / BASE_LABOR) * 100).toFixed(1);
         const qValPct = (((econ.quaternaryHumanGDP + econ.syntheticGDP) / econ.nominalGDP) * 100).toFixed(1);
         const qHumanPct = ((econ.quaternaryHumanGDP / econ.nominalGDP) * 100).toFixed(1);
-        return `<strong>${yr} Labor Inversion:</strong> Primary extraction employs ${pPct}% of humanity (${Math.round(econ.labor.primary)}M workers) for ${((econ.primaryGDP/econ.nominalGDP)*100).toFixed(1)}% of GDP, while ${qPct}% in Quaternary knowledge work capture ${econ.syntheticGDP > 0.6 ? `${qHumanPct}% human (+${((econ.syntheticGDP/econ.nominalGDP)*100).toFixed(1)}% AI compute = ${qValPct}%)` : `${qHumanPct}% of global value`}.`;
+        return `<strong>${yr} Human Workforce (${tip('Fixed 3.55B Baseline', 'Holds the global human workforce constant at today\'s 3.55B (ILO 2025/2026) so you see pure AI + robotics job reallocation without mixing in population growth. AI agents and physical robots are shown separately on top.')}):</strong> ${pPct}% (${Math.round(econ.labor.primary)}M) work in Primary for ${((econ.primaryGDP/econ.nominalGDP)*100).toFixed(1)}% of GDP, while ${qPct}% in Quaternary capture ${econ.syntheticGDP > 0.6 ? `${qHumanPct}% human (+${((econ.syntheticGDP/econ.nominalGDP)*100).toFixed(1)}% AI compute = ${qValPct}%)` : `${qHumanPct}%`}. ${econ.totalRobotFleetM > 6 ? `Plus <strong>${econ.totalRobotFleetM.toFixed(1)}M physical robots</strong> &amp; AI agents working alongside.` : ''}`;
       }
       if (state.act1Metric === 'productivity') {
         const qVpw = (econ.quaternaryHumanGDP * 1e6) / Math.max(1, econ.labor.quaternary);
         const pVpw = (econ.primaryGDP * 1e6) / Math.max(1, econ.labor.primary);
         const mult = (qVpw / Math.max(0.1, pVpw)).toFixed(1);
-        return `<strong>${yr} Value per Worker:</strong> Human Quaternary workers average $${qVpw.toFixed(1)}k/yr (${mult}× Primary's $${pVpw.toFixed(1)}k/yr) because symbols scale across borders at near-zero marginal cost, making knowledge work AI's first target.`;
+        return `<strong>${yr} Human Value per Worker (${tip('Constant 2026 $', 'Measured in constant 2026 dollars across human workers only, excluding software AI and robot fleet output.')}):</strong> Human Quaternary workers average $${qVpw.toFixed(1)}k/yr (${mult}× Primary's $${pVpw.toFixed(1)}k/yr) because symbols scale across borders at near-zero marginal cost, making knowledge work AI's first target.`;
       }
       return econ.t < 0.12
         ? `<strong>2026 Value Engine ($128.0T):</strong> Value builds from atoms (Primary) to infrastructure, care, symbols, and meaning. Scrub forward to watch <strong>Synthetic Compute</strong> and <strong>Embodied Robotics</strong> emerge.`
@@ -1932,7 +1933,7 @@
     const evalT = state.t < 0.08 ? 1.0 : state.t;
     const evalYr = Math.round(2026 + evalT * 10);
     const horizonYrs = Math.max(1, evalYr - 2026);
-    return `<strong>${horizonYrs}-Year Sensitivity (2026 → ${evalYr}):</strong> Tests how ±25% swings in each driver reshape the ${evalYr} outcome over ${horizonYrs} ${horizonYrs === 1 ? 'year' : 'years'}. Scrub the timeline below to inspect shorter horizons, hover any quadrant to explain it, or drag the crosshair.`;
+    return `<strong>${horizonYrs}-Year Sensitivity (2026 → ${evalYr}):</strong> Tests how ±25% swings in each driver reshape the ${evalYr} outcome (holding other levers fixed). Scrub the timeline above to inspect shorter horizons, hover any quadrant to explain it, or drag the crosshair.`;
   }
 
   function renderNotesDrawer(econ) {
@@ -2003,8 +2004,8 @@
           </p>
         </div>
         <div class="note-card">
-          <div class="note-head"><span class="note-title">Constant-2026-Dollar Scope</span><span class="badge">STATIC · SPEC</span></div>
-          <p class="note-body">All 2026–2036 outputs isolate the <strong>pure AI + Robotics structural shift</strong> over the $128.0T 2026 baseline (excluding baseline ~3%/yr organic population/capital compounding) so the technology impact is transparent and auditable.</p>
+          <div class="note-head"><span class="note-title">What Is Held Constant By Design</span><span class="badge">STATIC · SPEC</span></div>
+          <p class="note-body">To isolate the <strong>pure AI + Robotics shift</strong>, four baselines stay fixed at 2026: (1) constant 2026 dollars (no inflation or ~3%/yr organic growth), (2) fixed 3.55B human workforce (AI agents &amp; robots counted separately on top), (3) 2026 starting regional AIPI readiness, and (4) no black swan shocks (wars/pandemics).</p>
         </div>`;
     }
     notesContent.innerHTML = cards;
@@ -2015,9 +2016,9 @@
     const b = (active) => `btn btn-sm${active ? ' btn-primary' : ''}`;
     if (state.act === 0) {
       html = `
-        <button data-a1="gdp" class="${b(state.act1Metric==='gdp')}">Value ($T)</button>
-        <button data-a1="labor" class="${b(state.act1Metric==='labor')}">Workers (3.55B)</button>
-        <button data-a1="productivity" class="${b(state.act1Metric==='productivity')}">Value / Worker</button>
+        <button data-a1="gdp" class="${b(state.act1Metric==='gdp')}" data-tip="Sector output in constant 2026 dollars ($128T baseline, excluding inflation and background growth).">Value ($T)</button>
+        <button data-a1="labor" class="${b(state.act1Metric==='labor')}" data-tip="Fixed 3.55B global human workforce (2026 ILO baseline, held constant so job shifts aren't blurred by population growth). AI agents and robots appear separately on top.">Human Workers</button>
+        <button data-a1="productivity" class="${b(state.act1Metric==='productivity')}" data-tip="Annual nominal value added per human worker in constant 2026 dollars (excludes AI compute and robot fleet layers).">Value / Human</button>
       `;
     } else if (state.act === 1) {
       html = state.act2Focus ? `<button data-clear-a2="1" class="btn btn-sm">Show All 6 Swathes</button>` : `<span style="font-size:12px;color:var(--ink-muted)">Click any swathe to isolate</span>`;
@@ -2197,10 +2198,10 @@
     ctx.textAlign = 'center'; ctx.fillText(
       state.act1Metric === 'labor'
         ? (econ.frictionalGap >= 1
-            ? `3.55B GLOBAL WORKERS · ${Math.round(econ.frictionalGap)}M IN TRANSITION GAP (${econ.year})`
-            : `5 ECONOMIC SECTORS · 3.55B GLOBAL WORKERS (${econ.year})`)
-        : state.act1Metric === 'productivity' ? `ANNUAL VALUE ADDED PER WORKER ($K / YEAR · ${econ.year})`
-        : `VALUE CREATION STACK · $${econ.nominalGDP.toFixed(1)}T (${econ.year})`, w * 0.47, 26);
+            ? `3.55B HUMANS (FIXED 2026 BASE) · ${Math.round(econ.frictionalGap)}M TRANSITIONING · +${econ.totalRobotFleetM.toFixed(1)}M ROBOTS (${econ.year})`
+            : `3.55B HUMAN WORKERS (2026 BASELINE) · +${econ.totalRobotFleetM.toFixed(1)}M ROBOTS (${econ.year})`)
+        : state.act1Metric === 'productivity' ? `HUMAN VALUE ADDED PER WORKER ($K / YR · 2026 $ · ${econ.year})`
+        : `VALUE CREATION STACK · $${econ.nominalGDP.toFixed(1)}T (2026 $ · ${econ.year})`, w * 0.47, 26);
     ctx.textAlign = 'right';  ctx.fillText('FINAL DEMAND CAPTURE', w - padX, 26);
 
     if (state.act1Metric === 'productivity') {
@@ -2343,7 +2344,7 @@
       if (state.hoverHit && state.hoverHit.id === mn.id) { ctx.strokeStyle = pal.fg; ctx.lineWidth = 1.5; ctx.stroke(); }
       const cy = mn.y + mn.h * 0.5;
       const readout = useLabor
-        ? (mn.id === 'synthetic' ? 'Software Compute' : (mn.id === 'robotics' ? `${econ.totalRobotFleetM.toFixed(1)}M Robots` : `${Math.round(mn.labor)}M (${((mn.labor/BASE_LABOR)*100).toFixed(1)}%)`))
+        ? (mn.id === 'synthetic' ? `AI Agents (~${Math.round(econ.cogDisplaced)}M role-eq)` : (mn.id === 'robotics' ? `+${econ.totalRobotFleetM.toFixed(1)}M Robots (non-human)` : `${Math.round(mn.labor)}M humans (${((mn.labor/BASE_LABOR)*100).toFixed(1)}%)`))
         : `$${mn.val.toFixed(1)}T (${((mn.val/econ.nominalGDP)*100).toFixed(1)}%)`;
       const compact = mn.h < 34;
       ctx.textAlign = 'left';
@@ -2368,8 +2369,8 @@
       state.hitRegions.push({
         id: mn.id, x: mn.x - 10, y: mn.y, w: 215, h: mn.h, title: `${mn.name} (${econ.year})`,
         def: nodeDef,
-        body: mn.id === 'synthetic' ? `Wave 1 Software AI: $${mn.val.toFixed(1)}T nominal capture (${((mn.val/econ.nominalGDP)*100).toFixed(1)}% of global GDP).`
-          : (mn.id === 'robotics' ? `Wave 2 Embodied Robotics: $${mn.val.toFixed(1)}T capture across ${econ.totalRobotFleetM.toFixed(1)}M active robots (${econ.humanoidFleetM.toFixed(1)}M humanoids).`
+        body: mn.id === 'synthetic' ? `Separate from the 3.55B human workforce. Software agents don't map 1:1 to headcount: they cover ~${Math.round(econ.cogDisplaced)}M displaced role-equivalents plus new Jevons volume ($${mn.val.toFixed(1)}T nominal, ${((mn.val/econ.nominalGDP)*100).toFixed(1)}% of GDP).`
+          : (mn.id === 'robotics' ? `Counted on top of the 3.55B human workforce: ${econ.industrialFleetM.toFixed(1)}M industrial/logistics robots + ${econ.humanoidFleetM.toFixed(1)}M humanoids ($${mn.val.toFixed(1)}T nominal capture).`
           : `$${mn.val.toFixed(1)}T (${((mn.val/econ.nominalGDP)*100).toFixed(1)}% GDP) · ${Math.round(mn.labor)}M workers.\nExamples: ${meta ? meta.examples : ''}`)
       });
     });
@@ -2630,13 +2631,13 @@
       const val = lerp(minPct, maxPct, i / 4); ctx.fillText(`${val >= 0 ? '+' : ''}${Math.round(val)}%`, gx0 - 6, y + 4);
     }
     ctx.textAlign = 'center'; ctx.fillStyle = pal.muted; ctx.font = '12px "Inter", -apple-system, system-ui, sans-serif';
-    ctx.fillText('IMF AI Preparedness Index (0.3 → 0.8)', (gx0 + gx1) * 0.5, scY + scH - 11);
+    ctx.fillText('2026 Starting AI Readiness (IMF AIPI · Fixed Baseline · 0.3 → 0.8)', (gx0 + gx1) * 0.5, scY + scH - 11);
 
     const offsets = { na: { dy: -16, align: 'right' }, eu: { dy: 4, align: 'right' }, ea: { dy: 4, align: 'right' }, ssea: { dy: 16, align: 'left' }, mena: { dy: -14, align: 'left' }, latam: { dy: 16, align: 'left' }, ssa: { dy: 20, align: 'left' } };
     econ.regions.forEach(r => {
       const bx = lerp(gx0, gx1, clamp((r.aipi - 0.26) / 0.58, 0.05, 0.94));
       const by = lerp(gy1, gy0, clamp((r.pctChange - minPct) / (maxPct - minPct), 0.04, 0.95));
-      const br = 5.5 + Math.sqrt(r.gdp) * 1.1;
+      const br = 5.5 + Math.sqrt(r.newGDP) * 1.1;
       ctx.fillStyle = hexAlpha(r.displacementStress > 0.40 ? pal.quaternary : pal.secondary, state.act3Focus === r.id ? 0.95 : 0.8);
       ctx.beginPath(); ctx.arc(bx, by, br, 0, Math.PI * 2); ctx.fill();
       if (state.act3Focus === r.id) { ctx.strokeStyle = pal.fg; ctx.lineWidth = 2; ctx.stroke(); }
@@ -2657,7 +2658,7 @@
 
     ctx.font = '600 12px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillStyle = pal.muted;
     ctx.textAlign = 'left';  ctx.fillText(`SUPPLY BARBELL (${econ.year})`, leftX, 26);
-    ctx.textAlign = 'right'; ctx.fillText(`DUAL CONSUMERS · $${econ.nominalGDP.toFixed(1)}T FINAL DEMAND`, rightX + rightW, 26);
+    ctx.textAlign = 'right'; ctx.fillText(`DUAL CONSUMERS · $${econ.nominalGDP.toFixed(1)}T NOMINAL DEMAND (2026 $)`, rightX + rightW, 26);
 
     const sup = [
       { id: 's_atoms',   label: 'Atoms & Energy',       val: econ.primaryGDP,         base: 10.0, color: pal.primary },
