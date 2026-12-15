@@ -2,7 +2,7 @@
 
 **An interactive, open-source structural economic model exploring how global value ($128.0T nominal GDP, 3.55B workers) shifts under Wave 1 (Knowledge AI) and Wave 2 (Embodied Robotics) from 2026 to 2036.**
 
-- **Live explainer:** [mahtabsoin.com/value-flows](https://mahtabsoin.com/value-flows)
+- **Live explainer:** [mahtabsoin.com/value-flows](https://mahtabsoin.com/value-flows/)
 - **Author:** [Mahtab Soin](https://mahtabsoin.com) · Built with **Neon**
 - **Published:** December 14, 2026 · **Version:** `v1.0.0`
 - **License:** CC BY 4.0 (model, data & essay) · MIT (code)
@@ -54,4 +54,4 @@ Spot an accounting flaw, outdated source, or questionable elasticity? [Open a Gi
 
 ## Citation
 
-> Soin, M. (2026). *Where Value Flows: Interactive Two-Wave AI & Robotics Economic Model* (v1.0.0). https://mahtabsoin.com/value-flows
+> Soin, M. (2026). *Where Value Flows: Interactive Two-Wave AI & Robotics Economic Model* (v1.0.0). https://mahtabsoin.com/value-flows/
