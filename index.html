@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Where Value Flows — AI, Robotics &amp; The Economic Shift (2026–2036)</title>
+  <title>Where Value Flows: AI, Robotics &amp; The Economic Shift (2026–2036)</title>
   <meta name="description" content="An interactive, open-source structural economic model exploring how global value ($128.0T nominal GDP, 3.55B workers) shifts under Wave 1 (Knowledge AI) and Wave 2 (Embodied Robotics) from 2026 to 2036." />
   <meta name="author" content="Mahtab Soin" />
   <meta name="citation_title" content="Where Value Flows: Interactive Two-Wave AI &amp; Robotics Economic Model" />
   <meta name="citation_author" content="Mahtab Soin" />
   <meta name="citation_publication_date" content="2026/12/14" />
   <meta name="citation_online_date" content="2026/12/14" />
-  <meta property="og:title" content="Where Value Flows — AI, Robotics &amp; The Economic Shift (2026–2036)" />
+  <meta property="og:title" content="Where Value Flows: AI, Robotics &amp; The Economic Shift (2026–2036)" />
   <meta property="og:description" content="Interactive 5-chapter structural model mapping global value creation, two-wave AI &amp; robotics disruption, regional divergence, and dual-consumer equilibrium." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://mahtabsoin.com/value-flows" />
@@ -59,9 +59,12 @@
     ]
   }
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
     /* =========================================================================
-       100% SELF-CONTAINED EDITORIAL DESIGN SYSTEM (ZERO EXTERNAL DEPENDENCIES)
+       CLEAN HUMANIST SANS DESIGN SYSTEM (INSTANT SYSTEM FALLBACK)
        ========================================================================= */
     [data-theme="dark"] {
       --surface: #0E1012;
@@ -104,16 +107,18 @@
       padding: 0;
       background: var(--surface);
       color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
-      font-size: 14px;
-      line-height: 1.5;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
       transition: background-color 0.2s ease, color 0.2s ease;
     }
 
-    .serif {
-      font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, Cambria, serif;
-      letter-spacing: -0.02em;
+    .serif, .display {
+      font-family: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+      font-weight: 600;
+      letter-spacing: -0.025em;
     }
     .mono {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -133,7 +138,7 @@
       .shell { padding: 14px 14px 22px; gap: 12px; }
     }
 
-    /* Top Bar — Clean, Streamlined, Zero Clutter */
+    /* Top Bar, Clean, Streamlined, Zero Clutter */
     .topbar {
       display: flex;
       align-items: center;
@@ -527,7 +532,7 @@
       flex-wrap: wrap;
     }
 
-    /* Main Visual Stage — Generous, Gallery-Clean */
+    /* Main Visual Stage: Generous, Gallery-Clean */
     .stage-card {
       position: relative;
       border-radius: 11px;
@@ -543,7 +548,7 @@
     }
     #main-canvas { display: block; width: 100%; }
 
-    /* Cinema Transport Strip directly docked below Stage */
+    /* Cinema Transport Strip docked directly above Stage (no scrolling to scrub years) */
     .transport-bar {
       display: flex;
       align-items: center;
@@ -551,7 +556,7 @@
       gap: 14px;
       flex-wrap: wrap;
       padding: 10px 16px;
-      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
       background: var(--surface);
     }
     .timeline-wrap {
@@ -595,7 +600,7 @@
       gap: 6px;
     }
 
-    /* Slide-Over Drawers (Controls & Deep-Dive Notes — hidden by default!) */
+    /* Slide-Over Drawers (Controls & Deep-Dive Notes, hidden by default!) */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
@@ -1018,7 +1023,7 @@
           <span class="kpi-label"><span class="tip-term">Nominal</span></span>
           <span id="kpi-nominal" class="kpi-val mono">$128.0T</span>
         </div>
-        <div class="kpi" tabindex="0" data-tip="Quality-adjusted real output in 2026 dollars — includes the 'unpriced deflationary dividend' of abundant software, diagnostics, tutoring, and automated goods.">
+        <div class="kpi" tabindex="0" data-tip="Quality-adjusted real output in 2026 dollars, includes the 'unpriced deflationary dividend' of abundant software, diagnostics, tutoring, and automated goods.">
           <span class="kpi-label"><span class="tip-term">Real Output</span></span>
           <span id="kpi-real" class="kpi-val mono">$128.0T</span>
         </div>
@@ -1055,11 +1060,11 @@
     <!-- CONNECTED 5-CHAPTER STORY RAIL & MODELLED SENSITIVITY -->
     <div class="nav-bar">
       <nav id="act-nav" class="story-rail" aria-label="Story Chapters">
-        <button data-act="0" class="act-tab active" data-tip="Why start here: Before modeling disruption, map today's $128T economy and 3.55B workers — from raw atoms to human meaning — to see why knowledge work captures outsized value.">
+        <button data-act="0" class="act-tab active" data-tip="Why start here: Before modeling disruption, map today's $128T economy and 3.55B workers, from raw atoms to human meaning, to see why knowledge work captures outsized value.">
           <span class="act-kicker-row"><span class="act-badge mono">1</span><span class="act-kicker">Today</span></span>
           <span class="act-why">How value flows</span>
         </button>
-        <button data-act="1" class="act-tab" data-tip="Why two waves: Software AI hits high-margin knowledge work first; embodied robotics follows into factories &amp; grids — triggering a transition J-curve plus a grid-relief flywheel.">
+        <button data-act="1" class="act-tab" data-tip="Why two waves: Software AI hits high-margin knowledge work first; embodied robotics follows into factories &amp; grids, triggering a transition J-curve plus a grid-relief flywheel.">
           <span class="act-kicker-row"><span class="act-badge mono">2</span><span class="act-kicker">The Shock</span></span>
           <span class="act-why">AI &amp; robots strike</span>
         </button>
@@ -1071,7 +1076,7 @@
           <span class="act-kicker-row"><span class="act-badge mono">4</span><span class="act-kicker">2036 Shift</span></span>
           <span class="act-why">Where chips fall</span>
         </button>
-        <button data-act="4" class="act-tab" data-tip="Why test sensitivity: No 10-year forecast is fixed. Inspect which levers — distribution, Jevons demand, or regulation — actually decide whether abundance reaches households.">
+        <button data-act="4" class="act-tab" data-tip="Why test sensitivity: No 10-year forecast is fixed. Inspect which levers (distribution, Jevons demand, or regulation) actually decide whether abundance reaches households.">
           <span class="act-kicker-row"><span class="act-badge mono">5</span><span class="act-kicker">Stress Test</span></span>
           <span class="act-why">What drives it</span>
         </button>
@@ -1079,14 +1084,14 @@
 
       <div class="sens-panel" id="sensitivity-ctl" aria-label="Modelled Sensitivity Spectrum">
         <div class="sens-head">
-          <span class="sens-kicker tip-term" tabindex="0" data-tip="Modelled sensitivity spectrum — not a fixed forecast. Slide continuously between Friction &amp; Risk, Consensus, and Transformative Surge (or click any stop) to see how regulation, adoption speed, and distribution shift outcomes.">Modelled Sensitivity</span>
+          <span class="sens-kicker tip-term" tabindex="0" data-tip="Modelled sensitivity spectrum (not a fixed forecast). Slide continuously between Friction &amp; Risk, Consensus, and Transformative Surge (or click any stop) to see how regulation, adoption speed, and distribution shift outcomes.">Modelled Sensitivity</span>
           <span id="sens-badge" class="sens-badge"><span class="sens-dot"></span><span id="sens-label">Consensus</span></span>
         </div>
         <div class="sens-track-wrap">
           <input id="sens-slider" type="range" min="0" max="100" value="50" class="sens-slider" aria-label="Modelled sensitivity from Friction and Risk to Transformative Surge" />
         </div>
         <div class="sens-stops" id="quick-scenarios">
-          <button data-preset="friction" class="sens-stop" data-tip="Stress Test (0%): Heavy regulatory drag (55%), tight grids &amp; slow retraining — cuts 2036 real lift to +24% and leaves a persistent ~159M transition gap."><span class="stop-swatch"></span>Friction &amp; Risk</button>
+          <button data-preset="friction" class="sens-stop" data-tip="Stress Test (0%): Heavy regulatory drag (55%), tight grids &amp; slow retraining. Cuts 2036 real lift to +24% and leaves a persistent ~159M transition gap."><span class="stop-swatch"></span>Friction &amp; Risk</button>
           <button data-preset="consensus" class="sens-stop active" data-tip="Baseline (50%): Transformative AI + Robotics tempered by 35% regulatory friction (+36% real lift by 2036; transition gap recovers 56% from peak)."><span class="stop-swatch"></span>Consensus</button>
           <button data-preset="surge" class="sens-stop" data-tip="Bull Case (100%): Low friction (12%) &amp; early 2027/28 humanoid scale (+70% real lift by 2036, ~20% machine share, 35M robots relieving grid bottlenecks)."><span class="stop-swatch"></span>Transformative Surge</button>
         </div>
@@ -1099,14 +1104,9 @@
       <div id="act-controls" class="act-modes"></div>
     </section>
 
-    <!-- MAIN GALLERY STAGE + DOCKED CINEMA TRANSPORT -->
+    <!-- MAIN GALLERY STAGE WITH TOP-DOCKED YEAR TIMELINE -->
     <main class="stage-card">
-      <div id="stage-wrap" class="canvas-stage">
-        <canvas id="main-canvas"></canvas>
-        <div id="tooltip" class="canvas-tooltip hidden"></div>
-      </div>
-
-      <!-- Docked Cinema Player Transport -->
+      <!-- Top-Docked Timeline & Story Transport (no scrolling required) -->
       <div class="transport-bar">
         <button id="btn-play" class="btn btn-primary btn-sm">
           <svg id="icon-play" width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M2.5 1.8L10.2 6L2.5 10.2V1.8Z"/></svg>
@@ -1131,10 +1131,15 @@
           <button id="btn-next" class="btn btn-sm" aria-label="Next Act">Next →</button>
         </div>
       </div>
+
+      <div id="stage-wrap" class="canvas-stage">
+        <canvas id="main-canvas"></canvas>
+        <div id="tooltip" class="canvas-tooltip hidden"></div>
+      </div>
     </main>
 
     <!-- COMPANION ESSAY, AGENT-NATIVE TOOLS, HIDDEN CONTEXT & FEEDBACK -->
-    <article class="essay-wrap" aria-label="Companion Analysis and Methodology">
+    <article class="essay-wrap" aria-label="Plain-English Guide and Methodology">
 
       <!-- Byline, Live Version Stamp & Agent-Native Export Bar -->
       <div class="meta-strip">
@@ -1150,84 +1155,93 @@
         </div>
         <div class="agent-actions">
           <button id="btn-copy-ai" class="btn btn-sm" data-tip="Copies your exact current slider state, outputs, equations, and citation as a ready-to-paste prompt for Claude, Gemini, or ChatGPT.">Copy Snapshot for Your AI</button>
-          <button id="btn-copy-link" class="btn btn-sm" data-tip="Copies a link capturing your exact active chapter, year, and sensitivity parameters.">Copy Shareable Link</button>
-          <a href="./model.json" class="btn btn-sm mono" style="text-decoration:none" data-tip="Machine-readable JSON with verified 2026 baselines, scenarios, citation metadata, and 6 mathematical invariants.">model.json</a>
+          <button id="btn-copy-link" class="btn btn-sm" data-tip="Copies a link capturing your exact active chapter, year, and sensitivity settings.">Copy Shareable Link</button>
+          <a href="./model.json" class="btn btn-sm mono" style="text-decoration:none" data-tip="Machine-readable JSON with verified 2026 baselines, scenarios, citation metadata, and 6 mathematical conservation invariants.">model.json</a>
         </div>
       </div>
 
       <!-- 1. Plain-English Takeaways -->
       <section class="essay-sec">
-        <p class="essay-kicker">01 · Plain-English Reading</p>
-        <h2 class="essay-h2 serif">What the model actually says</h2>
+        <p class="essay-kicker">01 · The Big Picture</p>
+        <h2 class="essay-h2 display">What is actually happening, in plain English</h2>
         <p class="essay-lead">
-          Today’s $128T global economy is upside down: almost half of humanity works in physical extraction and industry to keep civilization running, while a much smaller share of symbolic knowledge workers captures over a quarter of global income. AI strikes that high-margin symbolic layer first — and embodied robotics follows into structured physical work.
+          Today’s <span class="tip-term" tabindex="0" data-tip="Source: IMF World Economic Outlook (Oct 2026). $128.0T nominal global GDP ($74.2T Advanced, $53.8T Emerging).">$128 trillion world economy</span> is upside down. Almost half of all working people grow food, dig minerals, or build physical things to keep civilization running, while a much smaller group of desk and knowledge workers takes home over a quarter of all income. AI hits that high-paid desk layer first, and physical robots follow right behind into warehouses, factories, and logistics.
         </p>
         <div class="essay-grid-2">
           <div class="ecard">
-            <span class="ecard-tag">The Two-Wave J-Curve</span>
-            <h3>Real abundance arrives faster than labor markets can re-sort</h3>
-            <p>In <strong>Sober Consensus</strong>, real output rises <strong>+36% ($174.2T)</strong> over 2026 — including <strong>+$15.9T</strong> of unpriced consumer surplus (cheaper software, tutoring, diagnostics, and automated goods). Yet worker displacement peaks around 2031 (~175M in transition) before retraining and new roles cut the gap by more than half by 2036.</p>
+            <span class="ecard-tag">The Transition Bump</span>
+            <h3>Stuff gets cheaper and better faster than jobs can reshuffle</h3>
+            <p>In the middle <span class="tip-term" tabindex="0" data-tip="Sober Consensus preset: alpha=64% knowledge AI ceiling, rho=50% robotics rollout, phi=35% regulatory friction, delta=45% distribution, sigma=78% retraining.">Consensus</span> case, the world produces about <strong>36% more real value</strong> within a decade, including almost <strong>$16 trillion in everyday benefits</strong> you barely see on a price tag (like near-free tutoring, faster medical checks, and cheaper goods). The bumpy part hits around 2031, when <span class="tip-term" tabindex="0" data-tip="Active adjustment gap peaks near 175M workers globally in 2031 (out of 3.55B total workers, ILO 2025/2026), then falls by more than half to ~77M by 2036 as retraining and new roles catch up.">roughly 175 million people</span> are caught between old work and new work before the dust settles.</p>
           </div>
           <div class="ecard">
-            <span class="ecard-tag">Where the Chips Fall</span>
-            <h3>Human value concentrates into a “Supply Barbell”</h3>
-            <p>Once autonomous software agents and ~24M robots become real economic buyers (~11% of GDP in Consensus, ~20% in Surge), routine digital and factory execution gets squeezed in the middle. Value concentrates at two ends: <strong>hard physical bottlenecks</strong> (power, grids, copper, silicon) and <strong>unfakeable human presence</strong> (relational care, fiduciary accountability, taste, and live meaning).</p>
+            <span class="ecard-tag">Where Value Lands</span>
+            <h3>The middle gets squeezed while both ends grow</h3>
+            <p>Once software agents and tens of millions of robots become active parts of the economy, routine screen work and repetitive factory tasks lose pricing power. Value piles up at two opposite ends (a <span class="tip-term" tabindex="0" data-tip="Called the Supply Barbell: value capture concentrates in scarce physical inputs (energy, grids, copper, silicon) and high-trust human services (care, judgment, culture), hollowing out routine middle execution.">barbell shape</span>): <strong>hard physical stuff</strong> you cannot fake (electricity, land, chips, minerals) and <strong>real human presence</strong> (hands-on care, accountability, taste, and live connection).</p>
           </div>
         </div>
       </section>
 
-      <!-- 2. Top Surprises -->
+      <!-- 2. Counterintuitive Twists -->
       <section class="essay-sec">
-        <p class="essay-kicker">02 · Counterintuitive Findings</p>
-        <h2 class="essay-h2 serif">Four things that surprised even the model</h2>
-        <div class="essay-grid-2">
+        <p class="essay-kicker">02 · Counterintuitive Twists</p>
+        <h2 class="essay-h2 display">Things that catch most people off guard</h2>
+        <div class="essay-grid-3">
           <div class="ecard">
-            <span class="ecard-tag">Surprise 01 · Jevons vs. Deflation</span>
-            <h3>Real output can 2.5× while nominal dollars shrink</h3>
-            <p>In software and routine knowledge work, unit prices fall so steeply that society gets dramatically more intelligence and capability for <em>fewer</em> nominal dollars. Traditional GDP undercounts that deflationary dividend — which is why separating <strong>Nominal GDP</strong> from <strong>Real Output + Unpriced Surplus</strong> matters.</p>
+            <span class="ecard-tag">Prices vs. Abundance</span>
+            <h3>Making much more can look like smaller dollar numbers</h3>
+            <p>When software, design, or routine office work drops to pennies, society gets vastly more of it while spending <em>fewer</em> total dollars. Standard GDP can actually look sluggish even while everyday life gets richer. That gap is why <span class="tip-term" tabindex="0" data-tip="Technical note: combines the Jevons Paradox (volume expands when unit prices fall) with unpriced consumer surplus (Real Output minus Nominal GDP = +$15.9T in Consensus 2036).">Real Output splits away from Nominal GDP</span>.</p>
           </div>
           <div class="ecard">
-            <span class="ecard-tag">Surprise 02 · Cross-Wave Synergy</span>
-            <h3>Robotics relieves the physical wall it also consumes</h3>
-            <p>Intuitively, adding tens of millions of robots should worsen power and hardware scarcity. Instead, because physical AI accelerates grid buildout, solar/nuclear construction, and factory automation, Wave 2 actually trims the <strong>Physical Wall (β)</strong> by ~18% in Consensus — unlocking room for Wave 1 compute to keep scaling.</p>
+            <span class="ecard-tag">AI Meets Hardware</span>
+            <h3>Robots help fix the very energy crunch they create</h3>
+            <p>It feels obvious that adding millions of robots would make power and hardware shortages worse. In practice, physical robots also build solar farms, grid lines, and chip factories faster, <span class="tip-term" tabindex="0" data-tip="Cross-wave feedback loop: Wave 2 robotics relieves roughly 18% of the physical bottleneck parameter (beta) in Consensus, based on IEA WEO Nov 2026 power buildout and Goldman Sachs Aug 2026 humanoid trajectories.">taking pressure off the physical bottleneck</span> so software AI can keep growing too.</p>
           </div>
           <div class="ecard">
-            <span class="ecard-tag">Surprise 03 · Institutions Beat Raw Tech</span>
-            <h3>Same AI ceiling, half the human prosperity</h3>
-            <p>Compare <strong>Consensus</strong> and <strong>Friction &amp; Risk</strong>: both share the exact same knowledge-AI capability (<strong>α = 64%</strong>). Yet heavy permitting drag (<strong>φ = 55%</strong>), concentrated rents (<strong>δ = 15%</strong>), and weak retraining (<strong>σ = 42%</strong>) cut 10-year real lift from <strong>+36% to +24%</strong> and leave ~159M workers stranded in 2036.</p>
+            <span class="ecard-tag">Tech vs. Rules</span>
+            <h3>The rules matter more than the raw technology</h3>
+            <p>Slide between <strong>Consensus</strong> and <strong>Friction &amp; Risk</strong>. Both assume the <span class="tip-term" tabindex="0" data-tip="Both presets hold Knowledge AI capability at alpha=64%. Friction raises regulatory/permitting drag (phi) to 55%, tightens physical bottlenecks (beta=0.78), lowers distribution (delta=15%), and slows retraining (sigma=42%).">exact same AI breakthrough</span>. Yet slow permitting, concentrated ownership, and weak retraining cut real prosperity gains by a third and leave twice as many people stuck in transition.</p>
           </div>
           <div class="ecard">
-            <span class="ecard-tag">Surprise 04 · The Quaternary Bounce</span>
-            <h3>Knowledge headcount drops sharply, then gently lifts</h3>
-            <p>Watch Quaternary workers in Act I: headcount falls from 462M toward ~336M as routine symbolic execution automates, then ticks back up slightly toward ~340M by 2036 as displaced professionals re-enter into AI-native orchestration, system architecture, audit, and human-in-the-loop sign-off.</p>
+            <span class="ecard-tag">The Dip and Bounce</span>
+            <h3>Desk work drops hard, then quietly climbs back</h3>
+            <p>Watch knowledge workers in Step 1. Headcount drops steeply as routine drafting, admin, and coding automate away, then <span class="tip-term" tabindex="0" data-tip="In Consensus, Quaternary headcount falls from 462M (2026) to ~336M (2033) before edging back up to ~340M by 2036 as 14% of reabsorbed cognitive workers move into AI-native oversight, architecture, and audit roles.">nudges back up in the mid-2030s</span> as companies hire people to steer agent fleets, audit decisions, and own complex judgment calls.</p>
+          </div>
+          <div class="ecard">
+            <span class="ecard-tag">New Buyers</span>
+            <h3>Machines become real paying customers</h3>
+            <p>For the first time in history, non-humans spend serious money. Software agents and physical robot fleets buy electricity, chips, cloud space, maintenance, and verified data, growing to <span class="tip-term" tabindex="0" data-tip="Modeled at 10.8% of global GDP (~$17.2T) in Consensus 2036 and 20.2% (~$37.2T) in Transformative Surge across software agents and 24M to 35M operational robots.">roughly 11% to 20% of global spending</span> and reshaping what industries get built.</p>
+          </div>
+          <div class="ecard">
+            <span class="ecard-tag">Global Map</span>
+            <h3>Some regions get squeezed twice while others leapfrog</h3>
+            <p>Countries that built export engines around remote back-office IT and low-cost assembly face a double pinch as AI and robots pull work back closer to home. At the same time, <span class="tip-term" tabindex="0" data-tip="Calibrated against IMF AI Preparedness Index (AIPI: 0.68 Advanced, 0.46 Emerging, 0.32 Low-Income) and IFR World Robotics 2026 (China 59% of robot installs, Asia 76%).">cheap mobile AI</span> lets younger economies leapfrog straight into better local healthcare, tutoring, and small-business tools.</p>
           </div>
         </div>
       </section>
 
-      <!-- 3. Epistemic Honesty: Fact vs Model -->
+      <!-- 3. Optimistic or Pessimistic? Fact vs Guesswork -->
       <section class="essay-sec">
-        <p class="essay-kicker">03 · Optimistic or Pessimistic?</p>
-        <h2 class="essay-h2 serif">Conditionally optimistic — and transparent about what is fact vs. model</h2>
+        <p class="essay-kicker">03 · Honest Check</p>
+        <h2 class="essay-h2 display">Optimistic or pessimistic? And what is fact vs. assumption?</h2>
         <p class="essay-lead">
-          Technically, the model is optimistic: humanity can produce dramatically more material and cognitive abundance per hour worked. Socially, it is <strong>conditional</strong>: whether that abundance feels like broad prosperity (<em>Baumol Abundance</em>) or concentrated rents (<em>Techno-Feudal Rentier</em>) is a policy and institutional choice, not a law of physics.
+          On pure capability, the outlook is optimistic: humanity can create a lot more material comfort and intelligence with far less drudgery. On whether it actually feels good for ordinary families, the answer is <strong>it depends on choices we make</strong>. Abundance can lift everyone up (<span class="tip-term" tabindex="0" data-tip="Economists call this Baumol Abundance: when manufactured goods and routine work become cheap, human care, craft, and personal services rise in relative value and wages.">broad prosperity</span>) or pool inside a tiny handful of asset owners (<span class="tip-term" tabindex="0" data-tip="Techno-Feudal Rentier regime: high productivity paired with low surplus distribution (delta) and slow retraining (sigma), leaving gains trapped in compute and infrastructure rents.">concentrated rents</span>).
         </p>
         <div class="essay-grid-2">
           <div class="ecard">
-            <span class="ecard-tag" style="color:var(--sens-surge)">Hard Anchors · Verified 2026 Data</span>
+            <span class="ecard-tag" style="color:var(--sens-surge)">Grounded in 2026 Data (Hover for Sources)</span>
             <ul>
-              <li><strong>$128.0T Global Nominal GDP</strong> across 7 regional blocs (IMF World Economic Outlook, Oct 2026).</li>
-              <li><strong>3.55B Global Workers</strong> across Agriculture, Industry &amp; Services (ILO / World Bank WDI 2025/2026).</li>
-              <li><strong>485 TWh → ~1,000 TWh</strong> data-center power trajectory and ~$4T capex (IEA WEO, Nov 2026).</li>
-              <li><strong>5.08M Industrial Robots</strong> (China 59% of installs, Asia 76% — IFR World Robotics, Sep 2026) and humanoid ramp (Goldman Sachs Physical AI, Aug 2026).</li>
-              <li><strong>IMF AI Preparedness Index (AIPI)</strong> regional readiness and exposure spreads.</li>
+              <li><span class="tip-term" tabindex="0" data-tip="IMF World Economic Outlook (Oct 2026): $128.0T total ($74.23T Advanced, $53.77T Emerging; US $32.64T, EU $22.81T, China $21.55T, Japan $4.34T, UK $4.27T)."><strong>$128 trillion</strong> global economy</span> split across seven world regions.</li>
+              <li><span class="tip-term" tabindex="0" data-tip="ILO & World Bank WDI (2025/2026): 3.55B global workers (26.1% Agriculture, 23.7% Industry, 50.2% Services)."><strong>3.55 billion</strong> working people</span> across farms, factories, services, desks, and leadership.</li>
+              <li><span class="tip-term" tabindex="0" data-tip="IEA World Energy Outlook (Nov 2026): 485 TWh data-center power in 2025 heading toward ~950 to 1,000 TWh by 2030, with ~$4.0T cumulative investment."><strong>Doubling data-center electricity</strong></span> and trillions in grid and chip buildout through 2030.</li>
+              <li><span class="tip-term" tabindex="0" data-tip="IFR World Robotics 2026 (Sep 2026): 5.08M operational industrial robots, 603k installed in 2025 (China 59%, Asia 76%). Goldman Sachs Physical AI (Aug 2026): 75k humanoids in 2026 scaling toward 890k/yr (2030) and 6.5M/yr (2035) as prices drop from $42k to $21k."><strong>5+ million active industrial robots</strong></span> today, with humanoid costs falling fast.</li>
             </ul>
           </div>
           <div class="ecard">
-            <span class="ecard-tag" style="color:var(--sens-consensus)">Structural Model · Thought-Tool Assumptions</span>
+            <span class="ecard-tag" style="color:var(--sens-consensus)">What Is Modelled (Not a Crystal Ball)</span>
             <ul>
-              <li>Isolates <strong>pure AI + Robotics structural shift</strong> on a constant 2026 baseline (separating it from baseline inflation or demographics).</li>
-              <li>2027–2036 Jevons elasticities (<strong>ε</strong>), regulatory friction (<strong>φ</strong>), distribution (<strong>δ</strong>), and reabsorption rates (<strong>σ</strong>) are interactive assumptions — not fixed predictions.</li>
-              <li>Enforces <strong>6 hard accounting identities</strong> across 121 stress-tested states (verified by <code>node tests/invariants.mjs</code>): sector sum, regional sum, dual-consumer sum, 3.55B labor conservation, and exact <code>Real − Nominal === Unpriced Surplus</code>.</li>
+              <li>Everything from 2027 to 2036 is a <strong>thought-tool</strong> isolating pure AI and robotics shifts on top of today’s economy, not a prediction of inflation, wars, or recessions.</li>
+              <li>Speed of adoption, regulation, retraining, and how broadly gains get shared are all <strong>interactive levers</strong> you can challenge in <strong>Tune Model</strong>.</li>
+              <li>Under the hood, the math is checked automatically so <span class="tip-term" tabindex="0" data-tip="Verified across 121 scenario-year stress tests via node tests/invariants.mjs: sector totals, regional totals, buyer quadrants, 3.55B workers, and Real minus Nominal = Unpriced Surplus all balance to zero error.">every dollar and every worker adds up cleanly</span> with zero missing pieces.</li>
             </ul>
           </div>
         </div>
@@ -1236,30 +1250,30 @@
       <!-- 4. Career & Meaning Playbook -->
       <section class="essay-sec">
         <p class="essay-kicker">04 · Practical Playbook</p>
-        <h2 class="essay-h2 serif">Work &amp; meaning across career stages</h2>
+        <h2 class="essay-h2 display">What this means for work and meaning</h2>
         <div class="essay-grid-3">
           <div class="ecard">
-            <span class="ecard-tag">Early-Career · 20s</span>
-            <h3>Build AI-native leverage + physical intuition</h3>
+            <span class="ecard-tag">Early Career · 20s</span>
+            <h3>Learn to steer machines, and stay close to the real world</h3>
             <ul>
-              <li><strong>Work:</strong> Don’t compete with AI on entry-level drafting or boilerplate. Become the person who orchestrates agent fleets, verifies edge cases, and ships full systems end-to-end — or pair software fluency with physical-world domains (energy, robotics, healthcare, field ops).</li>
-              <li><strong>Meaning:</strong> Treat real-world taste, in-person community, and craft as compounding assets. As synthetic output approaches zero cost, lived experience becomes rarer.</li>
+              <li><strong>Work:</strong> Don’t build your career around first drafts or routine busywork. Become the person who directs AI tools, spots when they are wrong, and ships complete outcomes, or pair tech fluency with real-world fields like energy, healthcare, robotics, or field operations.</li>
+              <li><strong>Meaning:</strong> Invest in taste, craft, and real in-person community. As digital content becomes effortless, genuine human experience becomes more valuable.</li>
             </ul>
           </div>
           <div class="ecard">
-            <span class="ecard-tag">Mid-Career · 30s–40s</span>
-            <h3>Move from execution to accountability</h3>
+            <span class="ecard-tag">Mid Career · 30s &amp; 40s</span>
+            <h3>Shift from doing tasks to owning trust</h3>
             <ul>
-              <li><strong>Work:</strong> Pure middle-layer coordination is the most exposed zone. Pivot toward the edges of the Supply Barbell: owning client trust, cross-domain judgment, regulatory/fiduciary sign-off, and problem framing — where someone must stand behind the outcome.</li>
-              <li><strong>Meaning:</strong> Decouple identity from narrow task output. Anchor self-worth in stewardship — mentoring people, curating standards, and building durable local or professional trust networks.</li>
+              <li><strong>Work:</strong> Pure middle-layer status chasing is the most exposed spot. Move toward the edges where a real person has to stand behind the call: client trust, tricky judgment across messy domains, safety sign-off, and deciding what problem is actually worth solving.</li>
+              <li><strong>Meaning:</strong> Separate who you are from how fast you clear an inbox. Anchor pride in mentoring others, setting high standards, and being someone people rely on.</li>
             </ul>
           </div>
           <div class="ecard">
             <span class="ecard-tag">Senior &amp; Leaders · 45+</span>
-            <h3>Own institutional trust &amp; capital allocation</h3>
+            <h3>Redesign around small amplified teams</h3>
             <ul>
-              <li><strong>Work:</strong> Your moat is institutional memory, high-stakes judgment, and the authority to absorb risk. Redesign teams around small senior pods amplified by AI and robotics, rather than protecting legacy headcount pyramids.</li>
-              <li><strong>Meaning:</strong> Use the productivity dividend to expand the Quinary layer — governance, civic institutions, culture, patronage, and mentoring the next generation through the transition J-curve.</li>
+              <li><strong>Work:</strong> Your real edge is pattern recognition, institutional trust, and the courage to own risk. Build lean, senior teams supercharged by AI and automation instead of defending giant legacy layers of middle coordination.</li>
+              <li><strong>Meaning:</strong> Use the time and wealth unlocked by automation to strengthen civic life, culture, governance, and mentorship so the next generation lands on its feet.</li>
             </ul>
           </div>
         </div>
@@ -1268,19 +1282,19 @@
       <!-- 5. Hidden Context: How This Was Built -->
       <details class="context-details">
         <summary>
-          <span>How This Was Built — Original Ask, Iterations &amp; Changelog (Hidden Context)</span>
+          <span>How this was built: original ask, iterations &amp; changelog (hidden context)</span>
           <span class="mono" style="font-size:11px;color:var(--ink-muted)">Expand ▾</span>
         </summary>
         <div class="context-body">
-          <p><strong>Original Prompt (Mahtab Soin · Dec 14, 2026):</strong> Build a non-slop, motion-explainer-grade visualization of how global value is created and captured across Primary, Secondary, Tertiary, Quaternary, and Quinary sectors — modeling Wave 1 AI on knowledge work, upstream/downstream flows, geographic divergence, sensitivity, and a post-transition economy where both humans and autonomous agents are consumers across invariant needs and mutating aspirations/meaning.</p>
+          <p><strong>Original Prompt (Mahtab Soin · Dec 14, 2026):</strong> Build a non-slop, visual explainer of how value is created and captured across the global economy, modeling AI on knowledge work first, upstream and downstream ripple effects, geography, sensitivity, and a post-transition world where both humans and autonomous agents act as consumers across unchanging needs and evolving aspirations and meaning.</p>
           <p><strong>How We Iterated With Neon:</strong></p>
           <ol>
-            <li><strong>Wave 1 Baseline &amp; 5-Act Motion Engine:</strong> Built a zero-dependency Canvas 2D + editorial cartographic explainer spanning Value Engine, Knowledge Shockwave, Global Tectonics, Dual-Consumer Equilibrium, and Tornado + 2D Phase Space Sensitivity.</li>
-            <li><strong>Added Wave 2 Embodied Robotics &amp; Synergies:</strong> Modeled industrial + humanoid robotics timelines alongside two cross-wave feedback loops (AI accelerating robotics R&amp;D, and robotics relieving physical grid/fab bottlenecks <strong>β</strong>).</li>
-            <li><strong>Fact-Check &amp; Design Overhaul:</strong> Re-anchored every 2026 baseline to Oct–Nov 2026 IMF, ILO, IEA, IFR, and Goldman Sachs releases; added explicit Regulatory Friction (<strong>φ</strong>), Light/Dark mode, plain-English hover micro-explainers, a connected 5-chapter Story Rail, and a continuous 3-color Modelled Sensitivity slider.</li>
-            <li><strong>121-Point Red-Team Mathematical Audit:</strong> Caught and eliminated four accounting discrepancies (regional sum drift, raw vs. net unpriced surplus mismatch, Primary/Secondary labor rebound artifacts, and Friction calibration) and locked all 6 conservation laws into automated CI tests.</li>
+            <li><strong>First Pass:</strong> Built a 5-chapter interactive visual engine mapping global value flows, knowledge-work disruption, regional divergence, dual consumers, and parameter sensitivity.</li>
+            <li><strong>Added Embodied Robotics:</strong> Layered physical robotics into the timeline along with two cross-wave loops (AI speeding up robotics breakthroughs, and robots relieving grid and factory bottlenecks).</li>
+            <li><strong>Fact-Check &amp; Redesign:</strong> Re-anchored every 2026 baseline to Oct/Nov 2026 IMF, ILO, IEA, IFR, and Goldman Sachs reports; added Light/Dark mode, hover explainers, a connected 5-step story rail, a color-coded sensitivity slider, and moved the year timeline to the top.</li>
+            <li><strong>121-Point Math Audit:</strong> Caught and fixed four real accounting quirks (regional total drift, raw vs. net unpriced surplus mismatch, Primary/Secondary labor rebound quirks, and Friction calibration) and locked all six conservation checks into automated tests.</li>
           </ol>
-          <p><strong>Changelog:</strong> <span class="mono">v1.0.0 (2026-12-14)</span> — Initial audited public release with machine-readable <code>model.json</code>, <code>llms.txt</code>, URL state sync, and 121-point invariant suite.</p>
+          <p><strong>Changelog:</strong> <span class="mono">v1.0.0 (2026-12-14)</span>: Initial audited release with machine-readable <code>model.json</code>, <code>llms.txt</code>, shareable URL state, and automated invariant tests.</p>
         </div>
       </details>
 
@@ -1289,7 +1303,7 @@
         <div class="feedback-box">
           <div class="feedback-copy">
             <h3>Spot an error or challenge an assumption?</h3>
-            <p>Models only get sharper when people try to break them. Flag a math quirk, outdated source, or questionable elasticity — the button below automatically attaches your current scenario, year, and slider settings.</p>
+            <p>Models only get sharper when people poke holes in them. Flag a math quirk, outdated number, or assumption you disagree with. The button automatically attaches your current scenario, year, and slider settings.</p>
           </div>
           <div class="agent-actions">
             <a id="btn-feedback-issue" href="https://github.com/mahtabsoin/where-value-flows/issues/new" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Report Error / Challenge Model</a>
@@ -1320,7 +1334,7 @@
         <div class="preset-stack" id="drawer-presets">
           <button data-preset="friction" class="preset-card">
             <div class="preset-card-top"><span><span class="preset-dot" style="background:var(--sens-friction)"></span>Friction &amp; Rentier Risk</span><span class="mono" style="font-size:11px;color:var(--sens-friction)">Stress Test</span></div>
-            <div class="preset-card-desc">Same tech ceiling under heavy regulatory drag (55%), tight grids &amp; slow retraining — cuts real lift to +24% and leaves a persistent ~159M transition gap in 2036.</div>
+            <div class="preset-card-desc">Same tech ceiling under heavy regulatory drag (55%), tight grids &amp; slow retraining. Cuts real lift to +24% and leaves a persistent ~159M transition gap in 2036.</div>
           </button>
           <button data-preset="consensus" class="preset-card active">
             <div class="preset-card-top"><span><span class="preset-dot" style="background:var(--sens-consensus)"></span>Sober Consensus</span><span class="mono" style="font-size:11px;color:var(--sens-consensus)">Baseline</span></div>
@@ -1383,7 +1397,7 @@
 
         <label class="slider-row">
           <div class="slider-head">
-            <span class="slider-name tip-term" data-tip="Tightness of physical limits: power grids, transformers, chip fabs, copper, lithium, and prime land. High β sends rents upstream — though Robotics (ρ) actively helps relieve β.">β · Physical &amp; Energy Wall</span>
+            <span class="slider-name tip-term" data-tip="Tightness of physical limits: power grids, transformers, chip fabs, copper, lithium, and prime land. High β sends rents upstream, though Robotics (ρ) actively helps relieve β.">β · Physical &amp; Energy Wall</span>
             <span id="val-beta" class="slider-val mono">0.55</span>
           </div>
           <input id="sl-beta" type="range" min="10" max="100" value="55" class="tactile-slider" />
@@ -1440,9 +1454,9 @@
           <span class="badge">STATIC · 2026</span>
         </div>
         <p class="note-body" style="font-size:12px;color:var(--ink-muted)">
-          <strong>GDP:</strong> IMF World Economic Outlook (Oct 2026) — $128.0T nominal ($74.2T Advanced, $53.8T Emerging; US $32.6T, EU $22.8T, China $21.5T, Japan $4.3T, UK $4.3T).<br/>
-          <strong>Labor &amp; Sectors:</strong> ILO &amp; World Bank WDI (2025/2026) — 3.55B global workers (26.1% Agriculture / 916M, 23.7% Industry, 50.2% Services).<br/>
-          <strong>Energy:</strong> IEA World Energy Outlook (Nov 2026) — 485 TWh data-center power doubling toward ~950–1,000 TWh by 2030 ($4.0T capex).<br/>
+          <strong>GDP:</strong> IMF World Economic Outlook (Oct 2026): $128.0T nominal ($74.2T Advanced, $53.8T Emerging; US $32.6T, EU $22.8T, China $21.5T, Japan $4.3T, UK $4.3T).<br/>
+          <strong>Labor &amp; Sectors:</strong> ILO &amp; World Bank WDI (2025/2026): 3.55B global workers (26.1% Agriculture / 916M, 23.7% Industry, 50.2% Services).<br/>
+          <strong>Energy:</strong> IEA World Energy Outlook (Nov 2026): 485 TWh data-center power doubling toward ~950–1,000 TWh by 2030 ($4.0T capex).<br/>
           <strong>Robotics:</strong> IFR World Robotics 2026 (Sep 2026: 5.08M operational stock, 603k installs, China 59%, Asia 76%) &amp; Goldman Sachs Physical AI (Aug 2026: 75k → 890k → 6.5M/yr humanoids, $42k → $21k ASP).<br/>
           <strong>Readiness:</strong> IMF AI Preparedness Index (AIPI: 0.68 Advanced, 0.46 Emerging, 0.32 Low-Income; ~40% global job exposure).
         </p>
@@ -1518,7 +1532,7 @@
   const KNOWLEDGE_SWATHES = [
     { id: 'admin',         name: 'Routine Info, Ops & Admin',    short: 'Ops & Admin',     gdp: 6.8, labor: 145, exposure: 0.85, jevons: 0.55, moat: 0.14, desc: 'Data entry, scheduling, claims processing, basic support, procurement. Low Jevons elasticity → sharp nominal compression.' },
     { id: 'finance_legal', name: 'Finance, Legal & Compliance',  short: 'Finance & Legal', gdp: 8.4, labor: 78,  exposure: 0.66, jevons: 0.92, moat: 0.56, desc: 'Underwriting, contract drafting, audit, regulatory compliance. Liability & fiduciary regulation preserve human sign-off.' },
-    { id: 'software',      name: 'Software, Data & Systems',     short: 'Software & Data', gdp: 5.9, labor: 52,  exposure: 0.76, jevons: 1.65, moat: 0.36, desc: 'Code generation, QA, analytics, integration. High Jevons elasticity — bespoke software explodes while humans shift to architecture.' },
+    { id: 'software',      name: 'Software, Data & Systems',     short: 'Software & Data', gdp: 5.9, labor: 52,  exposure: 0.76, jevons: 1.65, moat: 0.36, desc: 'Code generation, QA, analytics, integration. High Jevons elasticity: bespoke software explodes while humans shift to architecture.' },
     { id: 'rd_science',    name: 'R&D, Engineering & Discovery', short: 'R&D & Science',   gdp: 4.9, labor: 48,  exposure: 0.50, jevons: 1.80, moat: 0.74, desc: 'Drug discovery, materials science, chip & actuator design. Directly accelerates Wave 2 robotics via sim-to-real & materials R&D.' },
     { id: 'creative',      name: 'Media, Marketing & Design',    short: 'Media & Design',  gdp: 3.8, labor: 64,  exposure: 0.68, jevons: 1.08, moat: 0.34, desc: 'Bifurcates sharply: commodity assets fall to zero margin while authentic taste, live culture, and human provenance gain status.' },
     { id: 'mgmt_sales',    name: 'Coordination, Sales & Advice', short: 'Mgmt & Sales',    gdp: 3.7, labor: 75,  exposure: 0.54, jevons: 1.02, moat: 0.60, desc: 'Middle-layer status reporting automates rapidly; high-trust enterprise persuasion and agent/robot-fleet orchestration expand.' }
@@ -1532,7 +1546,7 @@
     { id: 'ssea',  name: 'South & SE Asia + Oceania', short: 'S/SE Asia',      gdp: 12.6, aipi: 0.45, knowledgeShare: 0.19, computeCap: 0.05, resourceEndow: 0.16, roboLead: 0.04, bpoExport: 0.34,  demoAge: 0.32, cx: 0.74, cy: 0.60, note: 'Faces a dual squeeze: BPO export repatriation (Wave 1) + automated factory reshoring (Wave 2), offset by cheap mobile-AI domestic health, education & commerce.' },
     { id: 'mena',  name: 'MENA & Eurasia',            short: 'MENA / Eurasia', gdp: 10.2, aipi: 0.48, knowledgeShare: 0.15, computeCap: 0.05, resourceEndow: 0.34, roboLead: 0.01, bpoExport: 0.04,  demoAge: 0.42, cx: 0.59, cy: 0.43, note: 'Upstream energy & sovereign-compute hub (low-cost gas + solar). Captures power-bottleneck rents as AI data-center & robot-fleet electricity doubles.' },
     { id: 'latam', name: 'Latin America',             short: 'LatAm',          gdp: 7.6,  aipi: 0.46, knowledgeShare: 0.16, computeCap: 0.02, resourceEndow: 0.30, roboLead: 0.01, bpoExport: 0.14,  demoAge: 0.44, cx: 0.30, cy: 0.68, note: 'Double upstream winner from copper, lithium & rare-earth demand (AI grids + robot batteries & actuators), balanced against nearshore assembly & BPO automation.' },
-    { id: 'ssa',   name: 'Sub-Saharan Africa',        short: 'Sub-Sah. Africa',gdp: 3.0,  aipi: 0.32, knowledgeShare: 0.08, computeCap: 0.00, resourceEndow: 0.28, roboLead: 0.00, bpoExport: 0.05,  demoAge: 0.14, cx: 0.53, cy: 0.67, note: 'Lowest immediate labor exposure (26% IMF), rich battery/magnet minerals, huge mobile-AI leapfrog potential—though factory robotics narrows classic industrialization.' }
+    { id: 'ssa',   name: 'Sub-Saharan Africa',        short: 'Sub-Sah. Africa',gdp: 3.0,  aipi: 0.32, knowledgeShare: 0.08, computeCap: 0.00, resourceEndow: 0.28, roboLead: 0.00, bpoExport: 0.05,  demoAge: 0.14, cx: 0.53, cy: 0.67, note: 'Lowest immediate labor exposure (26% IMF), rich battery/magnet minerals, huge mobile-AI leapfrog potential, though factory robotics narrows classic industrialization.' }
   ];
 
   const MAP_POLYGONS = {
@@ -1585,7 +1599,7 @@
     const R = clamp(p.rho * (1 - 0.45 * phi) * (0.45 * structCurve + 0.55 * humanoidCurve) * aiToRoboBoost, 0, 0.86);
     const reabsorbPhysCurve = smoothstep(Math.min(0.75, ronset + 0.14), 1.0, t);
 
-    // Synergy 2: Robotics accelerates grid, solar/nuclear & fab construction — relieving physical bottleneck β
+    // Synergy 2: Robotics accelerates grid, solar/nuclear & fab construction, relieving physical bottleneck β
     const bottleneckReliefPct = 0.38 * R;
     const betaEff = p.beta * (1 - bottleneckReliefPct);
 
@@ -1664,12 +1678,12 @@
     const capitalCaptureShift = (A * 0.10 + R * 0.06) * (1 - p.delta) - (A + R) * 0.016 * p.sigma;
     const laborIncomeShare = clamp(0.54 - capitalCaptureShift, 0.30, 0.60);
 
-    // 4. Machine Consumers (Software Agents + Embodied Robot Fleets) — Sober ~11% Consensus, ~20% Surge
+    // 4. Machine Consumers (Software Agents + Embodied Robot Fleets): Sober ~11% Consensus, ~20% Surge
     const roboAgentBoost = 0.055 * R;
     const agentShareTarget = clamp(0.01 + Math.max(0, p.gamma - 0.01) * capCurve * (1 - 0.3 * phi) + roboAgentBoost, 0.01, 0.36);
     const agentIncrementalSpend = BASE_GDP * (agentShareTarget - 0.01) * (1 + 0.16 * capCurve);
 
-    // 5. Upstream Physical Pull (Power, Copper, Silicon, Transformers — moderated by Robotics Relief Flywheel)
+    // 5. Upstream Physical Pull (Power, Copper, Silicon, Transformers, moderated by Robotics Relief Flywheel)
     const roboUpstreamPull = roboticsGDP * (0.28 + 0.18 * betaEff);
     const aiUpstreamPull = (qAIGDP + agentIncrementalSpend * 0.44) * (0.34 + 0.40 * betaEff);
     const physicalPull = aiUpstreamPull + roboUpstreamPull;
@@ -1832,13 +1846,13 @@
         const qPct = ((econ.labor.quaternary / BASE_LABOR) * 100).toFixed(1);
         const qValPct = (((econ.quaternaryHumanGDP + econ.syntheticGDP) / econ.nominalGDP) * 100).toFixed(1);
         const qHumanPct = ((econ.quaternaryHumanGDP / econ.nominalGDP) * 100).toFixed(1);
-        return `<strong>${yr} Labor Inversion:</strong> Primary extraction employs ${pPct}% of humanity (${Math.round(econ.labor.primary)}M workers) for ${((econ.primaryGDP/econ.nominalGDP)*100).toFixed(1)}% of GDP—while ${qPct}% in Quaternary knowledge work capture ${econ.syntheticGDP > 0.6 ? `${qHumanPct}% human (+${((econ.syntheticGDP/econ.nominalGDP)*100).toFixed(1)}% AI compute = ${qValPct}%)` : `${qHumanPct}% of global value`}.`;
+        return `<strong>${yr} Labor Inversion:</strong> Primary extraction employs ${pPct}% of humanity (${Math.round(econ.labor.primary)}M workers) for ${((econ.primaryGDP/econ.nominalGDP)*100).toFixed(1)}% of GDP, while ${qPct}% in Quaternary knowledge work capture ${econ.syntheticGDP > 0.6 ? `${qHumanPct}% human (+${((econ.syntheticGDP/econ.nominalGDP)*100).toFixed(1)}% AI compute = ${qValPct}%)` : `${qHumanPct}% of global value`}.`;
       }
       if (state.act1Metric === 'productivity') {
         const qVpw = (econ.quaternaryHumanGDP * 1e6) / Math.max(1, econ.labor.quaternary);
         const pVpw = (econ.primaryGDP * 1e6) / Math.max(1, econ.labor.primary);
         const mult = (qVpw / Math.max(0.1, pVpw)).toFixed(1);
-        return `<strong>${yr} Value per Worker:</strong> Human Quaternary workers average $${qVpw.toFixed(1)}k/yr (${mult}× Primary's $${pVpw.toFixed(1)}k/yr) because symbols scale across borders at near-zero marginal cost—making knowledge work AI's first target.`;
+        return `<strong>${yr} Value per Worker:</strong> Human Quaternary workers average $${qVpw.toFixed(1)}k/yr (${mult}× Primary's $${pVpw.toFixed(1)}k/yr) because symbols scale across borders at near-zero marginal cost, making knowledge work AI's first target.`;
       }
       return econ.t < 0.12
         ? `<strong>2026 Value Engine ($128.0T):</strong> Value builds from atoms (Primary) to infrastructure, care, symbols, and meaning. Scrub forward to watch <strong>Synthetic Compute</strong> and <strong>Embodied Robotics</strong> emerge.`
@@ -1851,7 +1865,7 @@
       return `<strong>${yr} Global Tectonics:</strong> North America captures frontier compute equity; East Asia leverages its 59–76% factory-robotics dominance; MENA &amp; LatAm capture power &amp; mineral rents; while BPO hubs absorb a dual ${tip('BPO Reversal', 'Remote back-office &amp; IT exports repatriating to hyperscale AI clouds.')}.`;
     }
     if (state.act === 3) {
-      return `<strong>${yr} Dual Consumers:</strong> Autonomous agents &amp; ${econ.totalRobotFleetM.toFixed(1)}M robots spend <strong>$${econ.consumers.agentTotal.toFixed(1)}T (${(econ.consumers.agentShare*100).toFixed(1)}%)</strong> on compute, power &amp; verification—narrowing the human ${tip('Supply Barbell', 'Value capture concentrates at two ends: Hard Physical Atoms and Unfakeable Human Presence &amp; Meaning, squeezing routine digital and factory execution in the middle.')} onto relational care and meaning (<strong>$${econ.consumers.humanMeaning.toFixed(1)}T</strong>).`;
+      return `<strong>${yr} Dual Consumers:</strong> Autonomous agents &amp; ${econ.totalRobotFleetM.toFixed(1)}M robots spend <strong>$${econ.consumers.agentTotal.toFixed(1)}T (${(econ.consumers.agentShare*100).toFixed(1)}%)</strong> on compute, power &amp; verification, narrowing the human ${tip('Supply Barbell', 'Value capture concentrates at two ends: Hard Physical Atoms and Unfakeable Human Presence &amp; Meaning, squeezing routine digital and factory execution in the middle.')} onto relational care and meaning (<strong>$${econ.consumers.humanMeaning.toFixed(1)}T</strong>).`;
     }
     const evalT = state.t < 0.08 ? 1.0 : state.t;
     const evalYr = Math.round(2026 + evalT * 10);
@@ -1873,7 +1887,7 @@
         </div>
         <div class="note-card">
           <div class="note-head"><span class="note-title" style="color:${pal.quaternary}">Why Knowledge Breaks First</span><span class="badge">STATIC · 2026</span></div>
-          <p class="note-body"><strong>Quaternary work</strong> ($33.5T across 462M workers) trades purely in symbols—zero hardware required. <strong>Wave 2 Robotics</strong> follows directly on today's 5.08M industrial robot base via Vision-Language-Action (VLA) models.</p>
+          <p class="note-body"><strong>Quaternary work</strong> ($33.5T across 462M workers) trades purely in symbols, with zero hardware required. <strong>Wave 2 Robotics</strong> follows directly on today's 5.08M industrial robot base via Vision-Language-Action (VLA) models.</p>
         </div>
         <div class="note-card">
           <div class="note-head"><span class="note-title" style="color:${pal.quinary}">ISIC Rev. 4 Reconciliation</span><span class="badge">STATIC · 2026</span></div>
@@ -1887,7 +1901,7 @@
         </div>
         <div class="note-card">
           <div class="note-head"><span class="note-title" style="color:${pal.quaternary}">Regulation &amp; Friction (φ=${Math.round(econ.phi*100)}%)</span><span class="badge live">LIVE · ${econ.year}</span></div>
-          <p class="note-body">Permitting, liability certification, compliance, and enterprise inertia throttle realized deployment below raw lab capability—flattening peak displacement while slowing real GDP capture.</p>
+          <p class="note-body">Permitting, liability certification, compliance, and enterprise inertia throttle realized deployment below raw lab capability, flattening peak displacement while slowing real GDP capture.</p>
         </div>
         <div class="note-card">
           <div class="note-head"><span class="note-title" style="color:${pal.tertiary}">Baumol Cost Disease &amp; J-Curve</span><span class="badge live">LIVE · ${econ.year}</span></div>
@@ -2109,13 +2123,13 @@
     ctx.globalAlpha = 1;
   }
 
-  // ACT I — VALUE ENGINE
+  // ACT I: VALUE ENGINE
   function drawAct1(w, h, econ, pal) {
     state.hitRegions = [];
     const padX = w < 640 ? 18 : 34;
     const topY = 48, botY = h - 32, availH = botY - topY;
 
-    ctx.font = '600 12px -apple-system, system-ui, sans-serif';
+    ctx.font = '600 12px "Inter", -apple-system, system-ui, sans-serif';
     ctx.fillStyle = pal.muted;
     ctx.textAlign = 'left';   ctx.fillText('FOUNDATIONAL INPUTS', padX, 26);
     ctx.textAlign = 'center'; ctx.fillText(
@@ -2143,15 +2157,15 @@
         ctx.fillStyle = hexAlpha(b.color, 0.9); roundRect(barLeft, cy - 20, Math.max(6, bw), 40, 6); ctx.fill();
 
         ctx.textAlign = 'right';
-        ctx.fillStyle = pal.fg; ctx.font = '600 14px -apple-system, system-ui, sans-serif';
+        ctx.fillStyle = pal.fg; ctx.font = '600 14px "Inter", -apple-system, system-ui, sans-serif';
         ctx.fillText(b.name, barLeft - 14, cy - 2);
-        ctx.fillStyle = pal.muted; ctx.font = '12px -apple-system, system-ui, sans-serif';
+        ctx.fillStyle = pal.muted; ctx.font = '12px "Inter", -apple-system, system-ui, sans-serif';
         ctx.fillText(w < 640 ? `${Math.round(b.curLabor)}M` : `${Math.round(b.curLabor)}M workers · $${b.curVal.toFixed(1)}T`, barLeft - 14, cy + 15);
 
         ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 14px ui-monospace, monospace';
         ctx.fillText(`$${b.vpw.toFixed(1)}k / yr`, barLeft + bw + 14, cy + 5);
 
-        state.hitRegions.push({ x: padX, y: cy - 26, w: w - padX * 2, h: 52, title: `${b.name} — ${b.sub}`, body: `$${b.curVal.toFixed(1)}T value added across ${Math.round(b.curLabor)}M workers ($${b.vpw.toFixed(1)}k/yr per worker).\n${b.examples}` });
+        state.hitRegions.push({ x: padX, y: cy - 26, w: w - padX * 2, h: 52, title: `${b.name}: ${b.sub}`, body: `$${b.curVal.toFixed(1)}T value added across ${Math.round(b.curLabor)}M workers ($${b.vpw.toFixed(1)}k/yr per worker).\n${b.examples}` });
       });
       return;
     }
@@ -2255,9 +2269,9 @@
 
     leftNodes.forEach(ln => {
       ctx.fillStyle = ln.color; roundRect(ln.x, ln.y, nodeWL, ln.h, 3); ctx.fill();
-      ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 13px -apple-system, system-ui, sans-serif';
+      ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 13px "Inter", -apple-system, system-ui, sans-serif';
       ctx.fillText(ln.label, ln.x + nodeWL + 10, ln.y + ln.h * 0.5 - 2);
-      if (!isNarrow) { ctx.fillStyle = pal.muted; ctx.font = '12px -apple-system, system-ui, sans-serif'; ctx.fillText(ln.sub, ln.x + nodeWL + 10, ln.y + ln.h * 0.5 + 14); }
+      if (!isNarrow) { ctx.fillStyle = pal.muted; ctx.font = '12px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillText(ln.sub, ln.x + nodeWL + 10, ln.y + ln.h * 0.5 + 14); }
       state.hitRegions.push({ id: ln.id, x: ln.x, y: ln.y, w: 155, h: ln.h, title: `Input · ${ln.label}`, body: `${ln.sub}. Foundational input flowing through the global value stack.` });
     });
 
@@ -2271,13 +2285,13 @@
       const compact = mn.h < 34;
       ctx.textAlign = 'left';
       if (mn.h < 25) {
-        ctx.fillStyle = pal.fg; ctx.font = '600 12.5px -apple-system, system-ui, sans-serif';
+        ctx.fillStyle = pal.fg; ctx.font = '600 12.5px "Inter", -apple-system, system-ui, sans-serif';
         const nmW = ctx.measureText(mn.name).width;
         ctx.fillText(mn.name, mn.x + nodeWM + 10, cy + 4);
         ctx.fillStyle = pal.muted; ctx.font = '11.5px ui-monospace, monospace';
         ctx.fillText(` · ${readout}`, mn.x + nodeWM + 10 + nmW, cy + 4);
       } else {
-        ctx.fillStyle = pal.fg; ctx.font = compact ? '600 12.5px -apple-system, system-ui, sans-serif' : '600 13.5px -apple-system, system-ui, sans-serif';
+        ctx.fillStyle = pal.fg; ctx.font = compact ? '600 12.5px "Inter", -apple-system, system-ui, sans-serif' : '600 13.5px "Inter", -apple-system, system-ui, sans-serif';
         ctx.fillText(mn.name, mn.x + nodeWM + 10, cy - (compact ? 1 : 2));
         ctx.fillStyle = pal.muted; ctx.font = compact ? '11.5px ui-monospace, monospace' : '12.5px ui-monospace, monospace';
         ctx.fillText(readout, mn.x + nodeWM + 10, cy + (compact ? 12 : 15));
@@ -2294,7 +2308,7 @@
     rightNodes.forEach(rn => {
       ctx.fillStyle = rn.color; roundRect(rn.x, rn.y, nodeWR, rn.h, 3); ctx.fill();
       const cy = rn.y + rn.h * 0.5;
-      ctx.textAlign = 'right'; ctx.fillStyle = pal.fg; ctx.font = '600 13px -apple-system, system-ui, sans-serif';
+      ctx.textAlign = 'right'; ctx.fillStyle = pal.fg; ctx.font = '600 13px "Inter", -apple-system, system-ui, sans-serif';
       ctx.fillText(rn.label, rn.x - 10, cy - 1);
       ctx.fillStyle = pal.muted; ctx.font = '12.5px ui-monospace, monospace';
       ctx.fillText(`$${rn.val.toFixed(1)}T (${((rn.val/econ.nominalGDP)*100).toFixed(0)}%)`, rn.x - 10, cy + 15);
@@ -2302,7 +2316,7 @@
     });
   }
 
-  // ACT II — TWO-WAVE SHOCKWAVE (AI + ROBOTICS + DUAL J-CURVE)
+  // ACT II: TWO-WAVE SHOCKWAVE (AI + ROBOTICS + DUAL J-CURVE)
   function drawAct2(w, h, econ, pal) {
     state.hitRegions = [];
     const padX = w < 640 ? 14 : 28, isNarrow = w < 760;
@@ -2310,7 +2324,7 @@
     const xL = padX, xC = xL + leftW + 12, xR = xC + centerW + 12;
     const topY = 46, botY = h - 106, stageH = botY - topY;
 
-    ctx.font = '600 12px -apple-system, system-ui, sans-serif';
+    ctx.font = '600 12px "Inter", -apple-system, system-ui, sans-serif';
     ctx.fillStyle = pal.primary;    ctx.textAlign = 'left';   ctx.fillText('← UPSTREAM & WAVE 2 ROBOTICS', xL, 26);
     ctx.fillStyle = pal.quaternary; ctx.textAlign = 'center'; ctx.fillText(`WAVE 1 KNOWLEDGE · 6 SWATHES (${econ.year})`, xC + centerW * 0.5, 26);
     ctx.fillStyle = pal.tertiary;   ctx.textAlign = 'right';  ctx.fillText('DOWNSTREAM SPILLOVER →', xR + rightW, 26);
@@ -2318,7 +2332,7 @@
     const upBoxes = [
       { id: 'up_energy', label: 'Grid & Primary Energy', val: `+$${econ.primaryUpstream.toFixed(1)}T`, sub: `${Math.round(econ.dcPowerTWh)} TWh (AI + Fleet)`, metric: clamp(econ.primaryUpstream / 10, 0.08, 1), color: pal.primary, detail: `IEA-anchored electricity & minerals (copper, uranium, gas, lithium). Includes ${Math.round(econ.roboPowerTWh)} TWh of robot charging.` },
       { id: 'up_silicon', label: 'Fabs, Grids & Hardware', val: `+$${econ.secondaryUpstream.toFixed(1)}T`, sub: `$${econ.cumulativeCapexT.toFixed(1)}T Capex Buildout`, metric: clamp(econ.secondaryUpstream / 16, 0.08, 1), color: pal.secondary, detail: `GPUs, transformers, liquid cooling, plus $3k–$6k of edge silicon & actuators per humanoid robot.` },
-      { id: 'up_robotics', label: 'Wave 2 · Embodied Robotics', val: `${econ.totalRobotFleetM.toFixed(1)}M Units`, sub: `Relieves −${(econ.bottleneckReliefPct*100).toFixed(0)}% Grid Wall β`, metric: clamp(econ.R, 0.08, 1), color: pal.robotics, detail: `AI × Robotics Flywheel: AI speeds up dexterity (${econ.humanoidFleetM.toFixed(1)}M humanoids + ${econ.industrialFleetM.toFixed(1)}M industrial). Robots then build grids & fabs faster—cutting physical scarcity β from ${state.params.beta.toFixed(2)} to ${econ.betaEff.toFixed(2)}.` }
+      { id: 'up_robotics', label: 'Wave 2 · Embodied Robotics', val: `${econ.totalRobotFleetM.toFixed(1)}M Units`, sub: `Relieves −${(econ.bottleneckReliefPct*100).toFixed(0)}% Grid Wall β`, metric: clamp(econ.R, 0.08, 1), color: pal.robotics, detail: `AI × Robotics Flywheel: AI speeds up dexterity (${econ.humanoidFleetM.toFixed(1)}M humanoids + ${econ.industrialFleetM.toFixed(1)}M industrial). Robots then build grids & fabs faster, cutting physical scarcity β from ${state.params.beta.toFixed(2)} to ${econ.betaEff.toFixed(2)}.` }
     ];
     const upGap = 12, upH = (stageH - upGap * 2) / 3;
     upBoxes.forEach((ub, i) => {
@@ -2329,9 +2343,9 @@
       ctx.fillStyle = ub.color; roundRect(xL + 14, y + upH - 14, (leftW - 28) * ub.metric, 5, 3); ctx.fill();
 
       ctx.textAlign = 'left';
-      ctx.fillStyle = pal.muted; ctx.font = '600 12.5px -apple-system, system-ui, sans-serif'; ctx.fillText(ub.label, xL + 14, y + 23);
+      ctx.fillStyle = pal.muted; ctx.font = '600 12.5px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillText(ub.label, xL + 14, y + 23);
       ctx.fillStyle = ub.color;  ctx.font = '700 20px ui-monospace, monospace'; ctx.fillText(ub.val, xL + 14, y + 49);
-      ctx.fillStyle = pal.fg;    ctx.font = '12.5px -apple-system, system-ui, sans-serif'; ctx.fillText(ub.sub, xL + 14, y + 70);
+      ctx.fillStyle = pal.fg;    ctx.font = '12.5px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillText(ub.sub, xL + 14, y + 70);
       state.hitRegions.push({ id: ub.id, x: xL, y, w: leftW, h: upH, title: ub.label, body: ub.detail });
     });
 
@@ -2346,9 +2360,9 @@
       ctx.fillStyle = pal.softFill; ctx.strokeStyle = pal.border; ctx.lineWidth = 1;
       roundRect(xR, y, rightW, dnH, 8); ctx.fill(); ctx.stroke();
       ctx.textAlign = 'left';
-      ctx.fillStyle = pal.muted; ctx.font = '600 12.5px -apple-system, system-ui, sans-serif'; ctx.fillText(db.label, xR + 14, y + 24);
+      ctx.fillStyle = pal.muted; ctx.font = '600 12.5px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillText(db.label, xR + 14, y + 24);
       ctx.fillStyle = db.color;  ctx.font = '700 20px ui-monospace, monospace'; ctx.fillText(db.val, xR + 14, y + 51);
-      ctx.fillStyle = pal.fg;    ctx.font = '12.5px -apple-system, system-ui, sans-serif'; ctx.fillText(db.sub, xR + 14, y + 73);
+      ctx.fillStyle = pal.fg;    ctx.font = '12.5px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillText(db.sub, xR + 14, y + 73);
       state.hitRegions.push({ id: db.id, x: xR, y, w: rightW, h: dnH, title: `Downstream · ${db.label}`, body: db.detail });
     });
 
@@ -2368,7 +2382,7 @@
       ctx.lineWidth = state.act2Focus === sw.id ? 1.5 : 1;
       roundRect(xC, y, centerW, swH, 7); ctx.fill(); ctx.stroke();
 
-      ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 13px -apple-system, system-ui, sans-serif';
+      ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 13px "Inter", -apple-system, system-ui, sans-serif';
       ctx.fillText(isNarrow ? sw.short : sw.name, xC + 12, y + 19);
       ctx.textAlign = 'right'; ctx.fillStyle = pal.muted; ctx.font = '12px ui-monospace, monospace';
       ctx.fillText(`${Math.round(sw.displaced)}M disp · ${sw.realMult.toFixed(1)}× vol`, xC + centerW - 12, y + 19);
@@ -2401,7 +2415,7 @@
       { c: pal.robotics,   l: 'Wave 2 Robotics Gap', tip: 'Structured physical workers (factories, logistics, warehousing) transitioning due to Embodied Robotics.' }
     ];
     let lx = padX;
-    ctx.font = '12px -apple-system, system-ui, sans-serif'; ctx.textAlign = 'left';
+    ctx.font = '12px "Inter", -apple-system, system-ui, sans-serif'; ctx.textAlign = 'left';
     legends.forEach((lg, idx) => {
       const tw = ctx.measureText(lg.l).width;
       ctx.fillStyle = lg.c; ctx.fillRect(lx, legY - 9, 10, 10);
@@ -2423,7 +2437,7 @@
     }
     const gx0 = padX + 215, gx1 = padX + jcW - 18, gyBot = jcY + jcH - 9, gyTop = jcY + 10;
 
-    ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 13px -apple-system, system-ui, sans-serif';
+    ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 13px "Inter", -apple-system, system-ui, sans-serif';
     ctx.fillText('Two-Wave Adjustment Gap', padX + 14, jcY + 24);
     ctx.fillStyle = pal.friction; ctx.font = '12.5px ui-monospace, monospace';
     ctx.fillText(`${Math.round(econ.frictionalGap)}M (${Math.round(econ.cogGap)}M AI + ${Math.round(econ.physGap)}M Robo)`, padX + 14, jcY + 44);
@@ -2451,7 +2465,7 @@
     });
   }
 
-  // ACT III — GLOBAL TECTONICS
+  // ACT III: GLOBAL TECTONICS
   function drawAct3(w, h, econ, pal) {
     state.hitRegions = [];
     const padX = w < 640 ? 14 : 26, isNarrow = w < 820;
@@ -2459,7 +2473,7 @@
     const scX = isNarrow ? padX : mapX + mapW + 18, scY = isNarrow ? mapY + mapH + 34 : 40;
     const scW = isNarrow ? w - padX * 2 : w - padX - scX, scH = isNarrow ? h - scY - 22 : h - 60;
 
-    ctx.font = '600 12px -apple-system, system-ui, sans-serif'; ctx.fillStyle = pal.muted; ctx.textAlign = 'left';
+    ctx.font = '600 12px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillStyle = pal.muted; ctx.textAlign = 'left';
     ctx.fillText(`CARTOGRAPHIC VALUE SHIFT & CROSS-BORDER ARCS (${econ.year})`, mapX, 24);
     ctx.fillText('IMF AI PREPAREDNESS (AIPI) × NET GDP LIFT', scX, scY - 16);
 
@@ -2504,7 +2518,7 @@
       ctx.fillStyle = hexAlpha(col, 0.88); ctx.beginPath(); ctx.arc(px, py, rad, 0, Math.PI * 2); ctx.fill();
       ctx.strokeStyle = pal.panel; ctx.lineWidth = 1.6; ctx.stroke();
 
-      ctx.textAlign = 'center'; ctx.fillStyle = pal.fg; ctx.font = '600 12.5px -apple-system, system-ui, sans-serif';
+      ctx.textAlign = 'center'; ctx.fillStyle = pal.fg; ctx.font = '600 12.5px "Inter", -apple-system, system-ui, sans-serif';
       ctx.fillText(r.short, px, py - rad - 6);
       ctx.fillStyle = pal.fg; ctx.font = '700 11.5px ui-monospace, monospace';
       ctx.fillText(state.act3Mode === 'stress' ? `${Math.round(r.displacementStress * 100)}%` : `${r.pctChange >= 0 ? '+' : ''}${r.pctChange.toFixed(0)}%`, px, py + 4);
@@ -2513,7 +2527,7 @@
     });
 
     const mlY = mapY + mapH - 14;
-    ctx.font = '12px -apple-system, system-ui, sans-serif'; ctx.textAlign = 'left';
+    ctx.font = '12px "Inter", -apple-system, system-ui, sans-serif'; ctx.textAlign = 'left';
     const arcLeg = [
       { c: pal.quaternary, t: 'BPO Repatriation', tip: 'Remote IT & back-office exports repatriate to automated hyperscale AI clouds.' },
       { c: pal.robotics,   t: 'Robotics Supply',  tip: 'East Asia (59% of 2025 installs in China) supplies industrial arms, actuators & humanoids globally.' },
@@ -2542,7 +2556,7 @@
       ctx.fillStyle = pal.muted; ctx.font = '11.5px ui-monospace, monospace'; ctx.textAlign = 'right';
       const val = lerp(minPct, maxPct, i / 4); ctx.fillText(`${val >= 0 ? '+' : ''}${Math.round(val)}%`, gx0 - 6, y + 4);
     }
-    ctx.textAlign = 'center'; ctx.fillStyle = pal.muted; ctx.font = '12px -apple-system, system-ui, sans-serif';
+    ctx.textAlign = 'center'; ctx.fillStyle = pal.muted; ctx.font = '12px "Inter", -apple-system, system-ui, sans-serif';
     ctx.fillText('IMF AI Preparedness Index (0.3 → 0.8)', (gx0 + gx1) * 0.5, scY + scH - 11);
 
     const offsets = { na: { dy: -16, align: 'right' }, eu: { dy: 4, align: 'right' }, ea: { dy: 4, align: 'right' }, ssea: { dy: 16, align: 'left' }, mena: { dy: -14, align: 'left' }, latam: { dy: 16, align: 'left' }, ssa: { dy: 20, align: 'left' } };
@@ -2555,20 +2569,20 @@
       if (state.act3Focus === r.id) { ctx.strokeStyle = pal.fg; ctx.lineWidth = 2; ctx.stroke(); }
 
       const lo = offsets[r.id] || { dy: 4, align: 'left' };
-      ctx.fillStyle = pal.fg; ctx.font = '600 12.5px -apple-system, system-ui, sans-serif'; ctx.textAlign = lo.align;
+      ctx.fillStyle = pal.fg; ctx.font = '600 12.5px "Inter", -apple-system, system-ui, sans-serif'; ctx.textAlign = lo.align;
       ctx.fillText(r.short, lo.align === 'right' ? bx - br - 6 : bx + br + 6, clamp(by + lo.dy, gy0 + 4, gy1 - 4));
       state.hitRegions.push({ id: r.id, type: 'region', x: bx - br - 6, y: by - br - 6, w: (br + 6) * 2, h: (br + 6) * 2, title: r.name, body: `AIPI ${r.aipi.toFixed(2)} · Net GDP ${r.pctChange>=0?'+':''}${r.pctChange.toFixed(1)}% · Stress ${Math.round(r.displacementStress*100)}%.` });
     });
   }
 
-  // ACT IV — WHERE CHIPS FALL (DUAL CONSUMERS × SUPPLY BARBELL)
+  // ACT IV: WHERE CHIPS FALL (DUAL CONSUMERS × SUPPLY BARBELL)
   function drawAct4(w, h, econ, pal) {
     state.hitRegions = [];
     const padX = w < 640 ? 14 : 28, isNarrow = w < 780;
     const topY = 46, botY = h - 22, stageH = botY - topY;
     const leftX = padX, leftW = isNarrow ? w * 0.34 : w * 0.255, rightW = w * 0.49, rightX = w - padX - rightW;
 
-    ctx.font = '600 12px -apple-system, system-ui, sans-serif'; ctx.fillStyle = pal.muted;
+    ctx.font = '600 12px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillStyle = pal.muted;
     ctx.textAlign = 'left';  ctx.fillText(`SUPPLY BARBELL (${econ.year})`, leftX, 26);
     ctx.textAlign = 'right'; ctx.fillText(`DUAL CONSUMERS · $${econ.nominalGDP.toFixed(1)}T FINAL DEMAND`, rightX + rightW, 26);
 
@@ -2623,7 +2637,7 @@
       ctx.fillStyle = pal.softFill; ctx.strokeStyle = pal.border; roundRect(sn.x, sn.y, leftW, sn.h, 7); ctx.fill(); ctx.stroke();
       ctx.fillStyle = sn.color; roundRect(sn.x, sn.y, 6, sn.h, 3); ctx.fill();
       const cy = sn.y + sn.h * 0.5;
-      ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 13px -apple-system, system-ui, sans-serif';
+      ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 13px "Inter", -apple-system, system-ui, sans-serif';
       ctx.fillText(sn.label, sn.x + 14, cy - (sn.h > 40 ? 3 : -4));
       if (sn.h > 40) {
         const dStr = sn.base > 0 ? `${sn.val >= sn.base ? '+' : ''}${(((sn.val - sn.base)/sn.base)*100).toFixed(0)}%` : (sn.id === 's_robo' ? `${econ.totalRobotFleetM.toFixed(1)}M BOTS` : 'NEW LAYER');
@@ -2641,16 +2655,16 @@
       roundRect(q.x, q.y, q.w, q.h, 9); ctx.fill(); ctx.stroke();
       ctx.textAlign = 'left';
       ctx.fillStyle = q.color; ctx.font = '700 11px ui-monospace, monospace'; ctx.fillText(`${q.species} · ${q.tag}`, q.x + 14, q.y + 22);
-      ctx.fillStyle = pal.fg;  ctx.font = '600 14px -apple-system, system-ui, sans-serif'; ctx.fillText(q.title, q.x + 14, q.y + 42);
+      ctx.fillStyle = pal.fg;  ctx.font = '600 14px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillText(q.title, q.x + 14, q.y + 42);
       const pct = (q.val / econ.nominalGDP) * 100;
       ctx.fillStyle = pal.fg;    ctx.font = '700 24px ui-monospace, monospace'; ctx.fillText(`$${q.val.toFixed(1)}T`, q.x + 14, q.y + 73);
       ctx.fillStyle = pal.muted; ctx.font = '12.5px ui-monospace, monospace'; ctx.fillText(`${pct.toFixed(1)}% of Global GDP`, q.x + 14, q.y + 92);
 
       let by = q.y + 114;
-      ctx.font = '12.5px -apple-system, system-ui, sans-serif';
+      ctx.font = '12.5px "Inter", -apple-system, system-ui, sans-serif';
       q.bullets.forEach(bl => {
         if (by < q.y + q.h - 10) {
-          ctx.fillStyle = q.color; ctx.fillText('—', q.x + 14, by);
+          ctx.fillStyle = q.color; ctx.fillText('•', q.x + 14, by);
           ctx.fillStyle = pal.muted; ctx.fillText(bl, q.x + 28, by);
           by += 20;
         }
@@ -2659,7 +2673,7 @@
     });
   }
 
-  // ACT V — 8-PARAMETER TORNADO + HOVERABLE 2D PHASE SPACE
+  // ACT V: 8-PARAMETER TORNADO + HOVERABLE 2D PHASE SPACE
   function getMetricValue(econ, key) {
     if (key === 'realGDP') return econ.realGDP;
     if (key === 'laborShare') return econ.laborIncomeShare * 100;
@@ -2683,7 +2697,7 @@
     const unit = state.act5Target === 'realGDP' ? 'T' : (state.act5Target === 'gap' ? 'M' : '%');
     const prefix = state.act5Target === 'realGDP' ? '$' : '';
 
-    ctx.font = '600 12px -apple-system, system-ui, sans-serif'; ctx.fillStyle = pal.muted; ctx.textAlign = 'left';
+    ctx.font = '600 12px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillStyle = pal.muted; ctx.textAlign = 'left';
     ctx.fillText(`TORNADO SENSITIVITY · ${horizonTag} · BASE ${prefix}${baseVal.toFixed(1)}${unit}`, leftX, 26);
     ctx.fillText(`2D PHASE SPACE · ${horizonTag} · DRAG CROSSHAIR`, rightX, rightY - 18);
 
@@ -2717,7 +2731,7 @@
     rows.forEach((r, i) => {
       const cy = leftY + 16 + i * rowH + rowH * 0.5, bh = Math.min(20, rowH * 0.56);
       ctx.textAlign = 'right'; ctx.fillStyle = r.key === 'rho' ? pal.robotics : pal.fg;
-      ctx.font = '500 12.5px -apple-system, system-ui, sans-serif'; ctx.fillText(r.label, chartX0 - 10, cy + 4);
+      ctx.font = '500 12.5px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillText(r.label, chartX0 - 10, cy + 4);
 
       const wHigh = (r.dHigh / maxDev) * halfSpan, wLow = (r.dLow / maxDev) * halfSpan;
       const drawHalf = (dx, isHigh) => {
@@ -2733,7 +2747,7 @@
       state.hitRegions.push({ id: 'torn_' + r.key, x: leftX, y: cy - rowH/2, w: leftW, h: rowH, title: `Sensitivity · ${r.label} (${horizonTag})`, body: `Over ${horizonYrs} yrs (2026→${evalYr}): lowering yields ${prefix}${r.vLow.toFixed(1)}${unit}; raising yields ${prefix}${r.vHigh.toFixed(1)}${unit} (total swing: ${r.swing.toFixed(1)}${unit}).` });
     });
 
-    ctx.font = '12px -apple-system, system-ui, sans-serif'; ctx.textAlign = 'left';
+    ctx.font = '12px "Inter", -apple-system, system-ui, sans-serif'; ctx.textAlign = 'left';
     ctx.fillStyle = pal.primary; ctx.fillRect(zeroX - 115, leftY + leftH - 19, 10, 10);
     ctx.fillStyle = pal.muted;   ctx.fillText('-25% Param', zeroX - 100, leftY + leftH - 10);
     ctx.fillStyle = pal.tertiary; ctx.fillRect(zeroX + 12, leftY + leftH - 19, 10, 10);
@@ -2768,12 +2782,12 @@
     ctx.strokeStyle = pal.border; ctx.strokeRect(px0, py0, px1 - px0, py1 - py0);
 
     const regimes = [
-      { id: 'reg_humanist',   label: 'HUMANIST STEADY-STATE',   align: 'left',  x: px0 + 12, y: py0 + 22, body: 'Low Jevons expansion (ε) + Broad distribution (δ): Gains don’t trigger runaway compute growth, but are shared widely—supporting shorter workweeks and vibrant local care/community.' },
+      { id: 'reg_humanist',   label: 'HUMANIST STEADY-STATE',   align: 'left',  x: px0 + 12, y: py0 + 22, body: 'Low Jevons expansion (ε) + Broad distribution (δ): Gains don’t trigger runaway compute growth, but are shared widely, supporting shorter workweeks and vibrant local care/community.' },
       { id: 'reg_abundance',  label: 'BAUMOL ABUNDANCE',        align: 'right', x: px1 - 12, y: py0 + 22, body: 'High Jevons expansion (ε) + Broad distribution (δ): Best-case regime! Goods and cognition become dirt-cheap while surplus circulates widely, fueling booming human care, culture, and meaning.' },
-      { id: 'reg_stagnation', label: 'DEFLATIONARY STAGNATION', align: 'left',  x: px0 + 12, y: py1 - 12, body: 'Low Jevons expansion (ε) + Concentrated capital (δ): Automation compresses wages without creating enough new demand or household purchasing power—leading to persistent slack.' },
+      { id: 'reg_stagnation', label: 'DEFLATIONARY STAGNATION', align: 'left',  x: px0 + 12, y: py1 - 12, body: 'Low Jevons expansion (ε) + Concentrated capital (δ): Automation compresses wages without creating enough new demand or household purchasing power, leading to persistent slack.' },
       { id: 'reg_rentier',    label: 'TECHNO-FEUDAL RENTIER',   align: 'right', x: px1 - 12, y: py1 - 12, body: 'High Jevons expansion (ε) + Concentrated capital (δ): Machine output and compute wealth soar, but gains pool in a tiny tier of GPU, power, and robot owners while household spending lags.' }
     ];
-    ctx.font = '700 11.5px -apple-system, system-ui, sans-serif';
+    ctx.font = '700 11.5px "Inter", -apple-system, system-ui, sans-serif';
     regimes.forEach(rg => {
       const tw = ctx.measureText(rg.label).width, rx = rg.align === 'left' ? rg.x : rg.x - tw;
       ctx.fillStyle = pal.light ? 'rgba(20,22,24,0.9)' : 'rgba(246,245,241,0.94)'; ctx.textAlign = rg.align;
@@ -2783,7 +2797,7 @@
       state.hitRegions.push({ id: rg.id, type: 'regime', x: rx - 4, y: rg.y - 14, w: tw + 8, h: 22, title: `Regime · ${rg.label}`, body: rg.body });
     });
 
-    ctx.fillStyle = pal.muted; ctx.font = '12.5px -apple-system, system-ui, sans-serif'; ctx.textAlign = 'center';
+    ctx.fillStyle = pal.muted; ctx.font = '12.5px "Inter", -apple-system, system-ui, sans-serif'; ctx.textAlign = 'center';
     ctx.fillText('Jevons Elasticity ε (0.4 → 2.0)', (px0 + px1) * 0.5, rightY + rightH - 10);
     ctx.save(); ctx.translate(rightX + 14, (py0 + py1) * 0.5); ctx.rotate(-Math.PI / 2); ctx.fillText('Surplus Distribution δ (0% → 80%)', 0, 0); ctx.restore();
 
@@ -3095,7 +3109,7 @@
     const econ = computeEconomy(state.params, state.t);
     const actNames = ['01 Today: How value flows', '02 The Shock: AI & robots strike', '03 The World: Who wins & loses', '04 2036 Shift: Where chips fall', '05 Stress Test: What drives it'];
     return [
-      `# Where Value Flows — Live Model Snapshot (v${MODEL_META.version})`,
+      `# Where Value Flows: Live Model Snapshot (v${MODEL_META.version})`,
       `Source: ${MODEL_META.canonicalUrl} (Author: ${MODEL_META.author}, built with ${MODEL_META.builtWith})`,
       `Machine-readable model & equations: ${MODEL_META.canonicalUrl}/model.json | Repo: ${MODEL_META.repoUrl}`,
       ``,
@@ -3119,7 +3133,7 @@
     const el = document.getElementById('btn-feedback-issue');
     if (!el) return;
     const econ = computeEconomy(state.params, state.t);
-    const title = `[Feedback / v${MODEL_META.version}] ${state.preset} (${econ.year}) — `;
+    const title = `[Feedback / v${MODEL_META.version}] ${state.preset} (${econ.year}): `;
     const body = [
       `### What feels off, surprising, or worth challenging?`,
       `(Describe the error, assumption, or question here)`,

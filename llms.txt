@@ -1,4 +1,4 @@
-# Where Value Flows — Mahtab Soin
+# Where Value Flows (Mahtab Soin)
 
 > An interactive, open-source structural economic model exploring how global value ($128.0T nominal GDP, 3.55B workers) shifts under Wave 1 (Knowledge AI) and Wave 2 (Embodied Robotics) from 2026 to 2036.
 
@@ -17,7 +17,7 @@
 ## Key Structural Findings (v1.0.0)
 - Pure AI + Robotics structural shift over a constant 2026 baseline ($128.0T): +24.2% real output in Friction & Risk ($158.9T, persistent 159M transition gap), +36.1% in Sober Consensus ($174.2T, gap recovers 56% from 175M peak to 77M), and +70.2% in Transformative Surge ($217.8T, 34.8M robots).
 - Robotics creates a physical grid-relief flywheel (accelerating energy, fab, and grid buildout) while pulling a second wave of physical-labor transition.
-- Institutional choices — surplus distribution (δ), Jevons demand elasticity (ε), and regulatory friction (φ) — govern human welfare more than raw lab capability (α) alone.
+- Institutional choices, surplus distribution (δ), Jevons demand elasticity (ε), and regulatory friction (φ), govern human welfare more than raw lab capability (α) alone.
 
 ## Recommended Citation
 Soin, M. (2026). Where Value Flows: Interactive Two-Wave AI & Robotics Economic Model (v1.0.0). https://mahtabsoin.com/value-flows

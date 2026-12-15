@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Where Value Flows — 121-Point Mathematical Conservation & Sync Audit
+ * Where Value Flows: 121-Point Mathematical Conservation & Sync Audit
  *
  * Zero-dependency Node.js verifier that:
  * 1. Extracts and executes the live economic solver directly from index.html
@@ -126,10 +126,18 @@ for (const key of ['friction', 'consensus', 'surge']) {
   }
 }
 
+// 3. Editorial style guardrail: zero em dashes anywhere in published files
+for (const rel of ['index.html', 'model.json', 'llms.txt']) {
+  const txt = fs.readFileSync(path.join(rootDir, rel), 'utf8');
+  if (txt.includes('\u2014') || txt.includes('&mdash;')) {
+    failures.push(`Editorial violation: em dash found in ${rel}`);
+  }
+}
+
 if (failures.length > 0) {
   console.error(`FAIL: ${failures.length} invariant violation(s):`);
   for (const f of failures) console.error('  -', f);
   process.exit(1);
 }
 
-console.log(`PASS: ${checks}/${checks} scenario-year conservation checks + model.json sync passed (v${modelJson.version}).`);
+console.log(`PASS: ${checks}/${checks} scenario-year conservation checks + model.json sync + zero-em-dash guard passed (v${modelJson.version}).`);

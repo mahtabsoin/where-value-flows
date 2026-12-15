@@ -21,14 +21,14 @@ jobs:
             const ym = now.toISOString().slice(0, 7);
             const title = `Semi-annual baseline refresh check (${ym})`;
             const body = [
-              'Automated semi-annual reminder (May / November) — never auto-publishes unverified figures.',
+              'Automated semi-annual reminder (May / November). Never auto-publishes unverified figures.',
               '',
               '### Official Anchors to Verify (`model.json` & `index.html`)',
-              '- [ ] **Global & Regional Nominal GDP** — Latest IMF World Economic Outlook (April / October release)',
-              '- [ ] **Global Employment & Sector Split** — Latest ILO / World Bank WDI',
-              '- [ ] **Data-Center Electricity & AI Capex** — Latest IEA World Energy Outlook',
-              '- [ ] **Industrial & Service Robots** — Latest IFR World Robotics report',
-              '- [ ] **Humanoid Ramp & ASP** — Latest analyst consensus / Goldman Sachs Physical AI',
+              '- [ ] **Global & Regional Nominal GDP**: Latest IMF World Economic Outlook (April / October release)',
+              '- [ ] **Global Employment & Sector Split**: Latest ILO / World Bank WDI',
+              '- [ ] **Data-Center Electricity & AI Capex**: Latest IEA World Energy Outlook',
+              '- [ ] **Industrial & Service Robots**: Latest IFR World Robotics report',
+              '- [ ] **Humanoid Ramp & ASP**: Latest analyst consensus / Goldman Sachs Physical AI',
               '',
               '### After Updating',
               '1. Bump `version` (`v1.x.0`), update `lastUpdated`, and append an entry to `changelog` in `model.json` & `index.html`.',

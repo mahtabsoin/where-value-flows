@@ -50,7 +50,7 @@ Asserts all 6 conservation laws across **Friction & Risk**, **Sober Consensus**,
 
 ## Challenge an Assumption / Report an Error
 
-Spot an accounting flaw, outdated source, or questionable elasticity? [Open a GitHub Issue](https://github.com/mahtabsoin/where-value-flows/issues/new) — or click **Report an Error / Challenge an Assumption** on the live page to auto-attach your exact slider state.
+Spot an accounting flaw, outdated source, or questionable elasticity? [Open a GitHub Issue](https://github.com/mahtabsoin/where-value-flows/issues/new), or click **Report an Error / Challenge an Assumption** on the live page to auto-attach your exact slider state.
 
 ## Citation
 
