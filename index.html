@@ -148,6 +148,25 @@
       padding-bottom: 12px;
       border-bottom: 1px solid var(--hairline);
     }
+    .brand-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+    .back-home {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      width: fit-content;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      text-decoration: none;
+      letter-spacing: 0.01em;
+      transition: color 0.15s ease;
+    }
+    .back-home:hover { color: var(--ink); }
     .brand {
       display: flex;
       align-items: baseline;
@@ -156,13 +175,13 @@
     }
     .brand h1 {
       margin: 0;
-      font-size: clamp(22px, 2.3vw, 28px);
-      font-weight: 400;
+      font-size: clamp(21px, 2.2vw, 26px);
+      font-weight: 600;
       line-height: 1.15;
       color: var(--ink);
     }
     .brand-year {
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       color: var(--ink-muted);
       padding: 2px 8px;
@@ -789,16 +808,38 @@
       position: absolute;
       pointer-events: none;
       z-index: 70;
-      max-width: 295px;
-      padding: 10px 13px;
-      border-radius: 8px;
+      max-width: 325px;
+      padding: 11px 14px;
+      border-radius: 9px;
       background: var(--panel);
       border: 1px solid var(--hairline-strong);
       color: var(--ink);
       font-size: 12.5px;
-      line-height: 1.45;
+      line-height: 1.46;
       box-shadow: var(--shadow);
     }
+    .tt-title { font-weight: 600; color: var(--ink); margin-bottom: 4px; font-size: 13px; }
+    .tt-def {
+      color: var(--ink);
+      font-size: 12.2px;
+      line-height: 1.44;
+      padding-bottom: 7px;
+      margin-bottom: 7px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .tt-body { color: var(--ink-muted); font-size: 12px; line-height: 1.46; white-space: pre-line; }
+    .glossary-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      padding-top: 10px;
+    }
+    .glossary-item {
+      font-size: 12.2px;
+      line-height: 1.48;
+      color: var(--ink-muted);
+    }
+    .glossary-item strong { color: var(--ink); font-weight: 600; }
     #micro-tip { position: fixed; }
     .hidden { display: none !important; }
 
@@ -1013,9 +1054,12 @@
   <div class="shell">
     <!-- STREAMLINED TOP BAR (NO SLOP TEXT) -->
     <header class="topbar">
-      <div class="brand">
-        <h1 class="serif">Where Value Flows</h1>
-        <span id="kpi-year" class="brand-year mono" tabindex="0" data-tip="Current modeled year along the 2026–2036 transition. Scrub the timeline bar below the chart to move through Wave 1 (Knowledge AI) and Wave 2 (Embodied Robotics).">2026</span>
+      <div class="brand-wrap">
+        <a href="https://mahtabsoin.com" class="back-home" aria-label="Back to mahtabsoin.com">← mahtabsoin.com</a>
+        <div class="brand">
+          <h1 class="display">Where Value Flows</h1>
+          <span id="kpi-year" class="brand-year mono" tabindex="0" data-tip="Current modeled year along the 2026 to 2036 transition. Scrub the timeline bar above the chart to move through Wave 1 (Knowledge AI) and Wave 2 (Embodied Robotics).">2026</span>
+        </div>
       </div>
 
       <div class="kpi-strip">
@@ -1456,11 +1500,29 @@
         <p class="note-body" style="font-size:12px;color:var(--ink-muted)">
           <strong>GDP:</strong> IMF World Economic Outlook (Oct 2026): $128.0T nominal ($74.2T Advanced, $53.8T Emerging; US $32.6T, EU $22.8T, China $21.5T, Japan $4.3T, UK $4.3T).<br/>
           <strong>Labor &amp; Sectors:</strong> ILO &amp; World Bank WDI (2025/2026): 3.55B global workers (26.1% Agriculture / 916M, 23.7% Industry, 50.2% Services).<br/>
-          <strong>Energy:</strong> IEA World Energy Outlook (Nov 2026): 485 TWh data-center power doubling toward ~950–1,000 TWh by 2030 ($4.0T capex).<br/>
+          <strong>Energy:</strong> IEA World Energy Outlook (Nov 2026): 485 TWh data-center power doubling toward ~950 to 1,000 TWh by 2030 ($4.0T capex).<br/>
           <strong>Robotics:</strong> IFR World Robotics 2026 (Sep 2026: 5.08M operational stock, 603k installs, China 59%, Asia 76%) &amp; Goldman Sachs Physical AI (Aug 2026: 75k → 890k → 6.5M/yr humanoids, $42k → $21k ASP).<br/>
           <strong>Readiness:</strong> IMF AI Preparedness Index (AIPI: 0.68 Advanced, 0.46 Emerging, 0.32 Low-Income; ~40% global job exposure).
         </p>
       </div>
+
+      <details class="adv-box">
+        <summary><span>Plain-English Glossary (12 Key Terms)</span><span class="mono">▾</span></summary>
+        <div class="glossary-list">
+          <div class="glossary-item"><strong>Primary Sector:</strong> Pulling raw materials straight from nature (farming, fishing, mining, oil, gas, minerals).</div>
+          <div class="glossary-item"><strong>Secondary Sector:</strong> Turning raw materials into physical goods and infrastructure (factories, construction, power grids, chips).</div>
+          <div class="glossary-item"><strong>Tertiary Sector:</strong> In-person services delivered directly to people or businesses (healthcare, trades, logistics, retail, hospitality).</div>
+          <div class="glossary-item"><strong>Quaternary Sector:</strong> Desk and brain work trading in information and symbols (software, finance, law, admin, design, R&amp;D).</div>
+          <div class="glossary-item"><strong>Quinary Sector:</strong> High-trust human leadership, governance, mentorship, live culture, taste, and meaning.</div>
+          <div class="glossary-item"><strong>Nominal vs. Real Output:</strong> Nominal counts dollars actually paid; Real Output adds the extra value people get when prices collapse (Unpriced Surplus).</div>
+          <div class="glossary-item"><strong>Jevons Paradox:</strong> When something gets drastically cheaper (like software or compute), people often use vastly more of it in total.</div>
+          <div class="glossary-item"><strong>Adjustment Gap (J-Curve):</strong> Workers temporarily caught between old roles being automated and new roles opening up.</div>
+          <div class="glossary-item"><strong>Supply Barbell:</strong> When routine middle work gets squeezed, value piles up at two ends: hard physical bottlenecks and unfakeable human presence.</div>
+          <div class="glossary-item"><strong>Machine Metabolism &amp; Objectives:</strong> Real budgets spent by AI agents and robot fleets on electricity, chips, repairs, verified data, APIs, and safety bonds.</div>
+          <div class="glossary-item"><strong>IMF AIPI (0 to 1):</strong> An IMF score measuring how ready a region's digital infrastructure, workforce skills, and laws are to capture AI gains.</div>
+          <div class="glossary-item"><strong>Baumol Abundance:</strong> When automated goods get cheap, hands-on human care, craft, and personal services rise in relative value and wages.</div>
+        </div>
+      </details>
     </div>
   </aside>
 
@@ -1521,11 +1583,11 @@
   const BASE_LABOR = 3550;  // 3.55B global workers (ILO 2025/2026)
 
   const SECTORS = [
-    { id: 'primary',    name: 'Primary',    sub: 'Matter & Energy',     gdp: 10.0, labor: 975,  colorKey: 'primary',    examples: 'Agriculture (26.1% global labor / 916M), oil & gas, uranium, copper, lithium, silicon sand, water.' },
-    { id: 'secondary',  name: 'Secondary',  sub: 'Industry & Silicon',  gdp: 27.6, labor: 790,  colorKey: 'secondary',  examples: 'Semiconductor fabs, power grids, transformers, data centers, advanced manufacturing, construction, robotics.' },
-    { id: 'tertiary',   name: 'Tertiary',   sub: 'Services & Care',     gdp: 42.0, labor: 1185, colorKey: 'tertiary',   examples: 'Hands-on healthcare & nursing, skilled trades, logistics, warehousing, hospitality, retail, personal care.' },
-    { id: 'quaternary', name: 'Quaternary', sub: 'Knowledge & Symbols', gdp: 33.5, labor: 462,  colorKey: 'quaternary', examples: 'Software/IT, finance & insurance, legal/audit, corporate admin, media/marketing, R&D, digital education.' },
-    { id: 'quinary',    name: 'Quinary',    sub: 'Meaning & Trust',     gdp: 14.9, labor: 138,  colorKey: 'quinary',    examples: 'Institutional governance, fiduciary accountability, live culture & art, mentorship, frontier science & curation.' }
+    { id: 'primary',    name: 'Primary',    sub: 'Matter & Energy',     gdp: 10.0, labor: 975,  colorKey: 'primary',    def: 'Pulling raw materials straight from nature (farming, fishing, mining, energy, and minerals).', examples: 'Agriculture (26.1% global labor / 916M), oil & gas, uranium, copper, lithium, silicon sand, water.' },
+    { id: 'secondary',  name: 'Secondary',  sub: 'Industry & Silicon',  gdp: 27.6, labor: 790,  colorKey: 'secondary',  def: 'Turning raw materials into physical goods, hardware, and infrastructure.', examples: 'Semiconductor fabs, power grids, transformers, data centers, advanced manufacturing, construction, robotics.' },
+    { id: 'tertiary',   name: 'Tertiary',   sub: 'Services & Care',     gdp: 42.0, labor: 1185, colorKey: 'tertiary',   def: 'In-person services delivered directly to people or businesses, rather than making physical goods.', examples: 'Hands-on healthcare & nursing, skilled trades, logistics, warehousing, hospitality, retail, personal care.' },
+    { id: 'quaternary', name: 'Quaternary', sub: 'Knowledge & Symbols', gdp: 33.5, labor: 462,  colorKey: 'quaternary', def: 'Desk and brain work trading in information, code, and symbols rather than physical objects.', examples: 'Software/IT, finance & insurance, legal/audit, corporate admin, media/marketing, R&D, digital education.' },
+    { id: 'quinary',    name: 'Quinary',    sub: 'Meaning & Trust',     gdp: 14.9, labor: 138,  colorKey: 'quinary',    def: 'High-trust human judgment, leadership, governance, live culture, taste, and mentorship.', examples: 'Institutional governance, fiduciary accountability, live culture & art, mentorship, frontier science & curation.' }
   ];
 
   // 6 Broad Swathes of Knowledge Work (exact sum = $33.5T, 462M workers)
@@ -2165,7 +2227,7 @@
         ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 14px ui-monospace, monospace';
         ctx.fillText(`$${b.vpw.toFixed(1)}k / yr`, barLeft + bw + 14, cy + 5);
 
-        state.hitRegions.push({ x: padX, y: cy - 26, w: w - padX * 2, h: 52, title: `${b.name}: ${b.sub}`, body: `$${b.curVal.toFixed(1)}T value added across ${Math.round(b.curLabor)}M workers ($${b.vpw.toFixed(1)}k/yr per worker).\n${b.examples}` });
+        state.hitRegions.push({ x: padX, y: cy - 26, w: w - padX * 2, h: 52, title: `${b.name} Sector (${b.sub})`, def: b.def, body: `$${b.curVal.toFixed(1)}T value added across ${Math.round(b.curLabor)}M workers ($${b.vpw.toFixed(1)}k/yr per worker).\nExamples: ${b.examples}` });
       });
       return;
     }
@@ -2272,7 +2334,8 @@
       ctx.textAlign = 'left'; ctx.fillStyle = pal.fg; ctx.font = '600 13px "Inter", -apple-system, system-ui, sans-serif';
       ctx.fillText(ln.label, ln.x + nodeWL + 10, ln.y + ln.h * 0.5 - 2);
       if (!isNarrow) { ctx.fillStyle = pal.muted; ctx.font = '12px "Inter", -apple-system, system-ui, sans-serif'; ctx.fillText(ln.sub, ln.x + nodeWL + 10, ln.y + ln.h * 0.5 + 14); }
-      state.hitRegions.push({ id: ln.id, x: ln.x, y: ln.y, w: 155, h: ln.h, title: `Input · ${ln.label}`, body: `${ln.sub}. Foundational input flowing through the global value stack.` });
+      const inDefs = { atoms: 'Raw physical resources extracted from Earth that every economy depends on.', capital: 'Machines, factories, power grids, chips, and robots that amplify human effort.', hands: 'Human physical presence, dexterity, care, and real-world craftsmanship.', minds: 'Human reasoning, domain expertise, trust, and decision-making.' };
+      state.hitRegions.push({ id: ln.id, x: ln.x, y: ln.y, w: 155, h: ln.h, title: `Input · ${ln.label}`, def: inDefs[ln.id], body: `${ln.sub}. Flows into every sector of the global economy.` });
     });
 
     midNodes.forEach(mn => {
@@ -2297,11 +2360,17 @@
         ctx.fillText(readout, mn.x + nodeWM + 10, cy + (compact ? 12 : 15));
       }
       const meta = SECTORS.find(s => s.id === mn.id);
+      const nodeDef = mn.id === 'synthetic'
+        ? 'Software AI systems (models and autonomous agents) doing cognitive work powered by chips and electricity.'
+        : (mn.id === 'robotics'
+          ? 'Physical AI machines (factory arms, warehouse bots, and humanoids) doing real-world physical labor.'
+          : (meta ? meta.def : ''));
       state.hitRegions.push({
         id: mn.id, x: mn.x - 10, y: mn.y, w: 215, h: mn.h, title: `${mn.name} (${econ.year})`,
-        body: mn.id === 'synthetic' ? `Wave 1 Software AI layer: $${mn.val.toFixed(1)}T nominal capture. Powered by electricity & silicon.`
-          : (mn.id === 'robotics' ? `Wave 2 Embodied Robotics layer: $${mn.val.toFixed(1)}T capture across ${econ.totalRobotFleetM.toFixed(1)}M active robots (${econ.humanoidFleetM.toFixed(1)}M humanoids).`
-          : `$${mn.val.toFixed(1)}T (${((mn.val/econ.nominalGDP)*100).toFixed(1)}% GDP) · ${Math.round(mn.labor)}M workers.\n${meta ? meta.examples : ''}`)
+        def: nodeDef,
+        body: mn.id === 'synthetic' ? `Wave 1 Software AI: $${mn.val.toFixed(1)}T nominal capture (${((mn.val/econ.nominalGDP)*100).toFixed(1)}% of global GDP).`
+          : (mn.id === 'robotics' ? `Wave 2 Embodied Robotics: $${mn.val.toFixed(1)}T capture across ${econ.totalRobotFleetM.toFixed(1)}M active robots (${econ.humanoidFleetM.toFixed(1)}M humanoids).`
+          : `$${mn.val.toFixed(1)}T (${((mn.val/econ.nominalGDP)*100).toFixed(1)}% GDP) · ${Math.round(mn.labor)}M workers.\nExamples: ${meta ? meta.examples : ''}`)
       });
     });
 
@@ -2312,7 +2381,8 @@
       ctx.fillText(rn.label, rn.x - 10, cy - 1);
       ctx.fillStyle = pal.muted; ctx.font = '12.5px ui-monospace, monospace';
       ctx.fillText(`$${rn.val.toFixed(1)}T (${((rn.val/econ.nominalGDP)*100).toFixed(0)}%)`, rn.x - 10, cy + 15);
-      state.hitRegions.push({ id: rn.id, x: rn.x - 165, y: rn.y, w: 180, h: rn.h, title: `Final Demand · ${rn.label}`, body: `${rn.sub}. $${rn.val.toFixed(1)}T (${((rn.val/econ.nominalGDP)*100).toFixed(1)}% of ${econ.year} GDP).` });
+      const rDefs = { h_needs: 'Everyday essentials humans always need: food, housing, healthcare, energy, and safety.', h_mean: 'Evolving human aspirations: status, live culture, trust, learning, craft, and community.', a_meta: 'What AI agents and robot fleets must buy just to stay running: power, chips, cooling, batteries, and maintenance.', a_obj: 'What autonomous machines buy to complete tasks: verified sensor data, API tolls, identity proofs, and safety bonds.' };
+      state.hitRegions.push({ id: rn.id, x: rn.x - 165, y: rn.y, w: 180, h: rn.h, title: `Final Demand · ${rn.label}`, def: rDefs[rn.id], body: `$${rn.val.toFixed(1)}T (${((rn.val/econ.nominalGDP)*100).toFixed(1)}% of ${econ.year} GDP). Includes ${rn.sub.toLowerCase()}.` });
     });
   }
 
@@ -2523,7 +2593,7 @@
       ctx.fillStyle = pal.fg; ctx.font = '700 11.5px ui-monospace, monospace';
       ctx.fillText(state.act3Mode === 'stress' ? `${Math.round(r.displacementStress * 100)}%` : `${r.pctChange >= 0 ? '+' : ''}${r.pctChange.toFixed(0)}%`, px, py + 4);
 
-      state.hitRegions.push({ id: r.id, type: 'region', x: px - rad - 18, y: py - rad - 18, w: (rad + 18) * 2, h: (rad + 18) * 2, title: `${r.name}`, body: `GDP: $${r.gdp.toFixed(1)}T → $${r.newGDP.toFixed(1)}T (${r.pctChange>=0?'+':''}${r.pctChange.toFixed(1)}%) | IMF AIPI: ${r.aipi.toFixed(2)} | Stress: ${Math.round(r.displacementStress*100)}%.\n${r.note}` });
+      state.hitRegions.push({ id: r.id, type: 'region', x: px - rad - 18, y: py - rad - 18, w: (rad + 18) * 2, h: (rad + 18) * 2, title: `${r.name} (${econ.year})`, def: `AI Readiness (IMF AIPI): ${r.aipi.toFixed(2)} out of 1.0 (measures digital infrastructure, skills, and laws).`, body: `GDP: $${r.gdp.toFixed(1)}T → $${r.newGDP.toFixed(1)}T (${r.pctChange>=0?'+':''}${r.pctChange.toFixed(1)}%) · Transition Stress: ${Math.round(r.displacementStress*100)}%.\n${r.note}` });
     });
 
     const mlY = mapY + mapH - 14;
@@ -2571,7 +2641,7 @@
       const lo = offsets[r.id] || { dy: 4, align: 'left' };
       ctx.fillStyle = pal.fg; ctx.font = '600 12.5px "Inter", -apple-system, system-ui, sans-serif'; ctx.textAlign = lo.align;
       ctx.fillText(r.short, lo.align === 'right' ? bx - br - 6 : bx + br + 6, clamp(by + lo.dy, gy0 + 4, gy1 - 4));
-      state.hitRegions.push({ id: r.id, type: 'region', x: bx - br - 6, y: by - br - 6, w: (br + 6) * 2, h: (br + 6) * 2, title: r.name, body: `AIPI ${r.aipi.toFixed(2)} · Net GDP ${r.pctChange>=0?'+':''}${r.pctChange.toFixed(1)}% · Stress ${Math.round(r.displacementStress*100)}%.` });
+      state.hitRegions.push({ id: r.id, type: 'region', x: bx - br - 6, y: by - br - 6, w: (br + 6) * 2, h: (br + 6) * 2, title: r.name, def: `AI Readiness score (0 to 1): ${r.aipi.toFixed(2)}. Higher readiness captures faster productivity gains.`, body: `Net GDP shift: ${r.pctChange>=0?'+':''}${r.pctChange.toFixed(1)}% · Transition Stress: ${Math.round(r.displacementStress*100)}%.` });
     });
   }
 
@@ -2647,7 +2717,7 @@
         ctx.textAlign = 'right'; ctx.fillStyle = pal.muted; ctx.font = '12px ui-monospace, monospace';
         ctx.fillText(`$${sn.val.toFixed(1)}T`, sn.x + leftW - 10, cy + 4);
       }
-      state.hitRegions.push({ id: sn.id, x: sn.x, y: sn.y, w: leftW, h: sn.h, title: `Supply Barbell · ${sn.label}`, body: `${econ.year}: $${sn.val.toFixed(1)}T (${((sn.val/econ.nominalGDP)*100).toFixed(1)}% of nominal GDP). 2026 baseline: $${sn.base.toFixed(1)}T.` });
+      state.hitRegions.push({ id: sn.id, x: sn.x, y: sn.y, w: leftW, h: sn.h, title: `${sn.label} (${econ.year})`, def: 'Part of the Supply Barbell: as routine middle work automates, value concentrates in scarce physical inputs and unfakeable human presence.', body: `${econ.year}: $${sn.val.toFixed(1)}T (${((sn.val/econ.nominalGDP)*100).toFixed(1)}% of nominal GDP). 2026 baseline: $${sn.base.toFixed(1)}T.` });
     });
 
     quads.forEach(q => {
@@ -2744,7 +2814,8 @@
       ctx.textAlign = 'left'; ctx.fillStyle = pal.muted; ctx.font = '11.5px ui-monospace, monospace';
       ctx.fillText(`±${(r.swing/2).toFixed(1)}${unit}`, zeroX + Math.max(0, wLow, wHigh) + 7, cy + 4);
 
-      state.hitRegions.push({ id: 'torn_' + r.key, x: leftX, y: cy - rowH/2, w: leftW, h: rowH, title: `Sensitivity · ${r.label} (${horizonTag})`, body: `Over ${horizonYrs} yrs (2026→${evalYr}): lowering yields ${prefix}${r.vLow.toFixed(1)}${unit}; raising yields ${prefix}${r.vHigh.toFixed(1)}${unit} (total swing: ${r.swing.toFixed(1)}${unit}).` });
+      const pDefs = { alpha: 'Share of desk and knowledge work technically automatable by software AI.', rho: 'Speed and scale of physical factory, warehouse, and humanoid robot rollout.', phi: 'Real-world speed bumps: permitting, safety rules, liability law, and slow adoption.', epsilon: 'How much total volume expands when AI or robots make work drastically cheaper (Jevons effect).', delta: 'How broadly productivity gains reach everyday households vs. pooling in concentrated capital rents.', beta: 'Tightness of physical limits like power grids, transformers, chip fabs, and minerals.', gamma: 'Share of GDP spent autonomously by software agents on compute, APIs, and data.', sigma: 'Share of displaced workers successfully retraining into new care, orchestration, and meaning roles.' };
+      state.hitRegions.push({ id: 'torn_' + r.key, x: leftX, y: cy - rowH/2, w: leftW, h: rowH, title: `${r.label} (${horizonTag})`, def: pDefs[r.key], body: `Over ${horizonYrs} yrs (2026→${evalYr}): lowering yields ${prefix}${r.vLow.toFixed(1)}${unit}; raising yields ${prefix}${r.vHigh.toFixed(1)}${unit} (total swing: ${r.swing.toFixed(1)}${unit}).` });
     });
 
     ctx.font = '12px "Inter", -apple-system, system-ui, sans-serif'; ctx.textAlign = 'left';
@@ -2895,7 +2966,7 @@
     state.hoverHit = hit || null;
     if (hit) {
       canvas.style.cursor = (hit.type === 'swathe' || hit.type === 'region') ? 'pointer' : (hit.type === 'regime' ? 'help' : 'default');
-      tooltipEl.innerHTML = `<div style="font-weight:600;margin-bottom:4px">${hit.title}</div><div style="color:var(--ink-muted);white-space:pre-line">${hit.body}</div>`;
+      tooltipEl.innerHTML = `<div class="tt-title">${hit.title}</div>${hit.def ? `<div class="tt-def">${hit.def}</div>` : ''}<div class="tt-body">${hit.body}</div>`;
       tooltipEl.classList.remove('hidden');
       const sw = stageWrap.clientWidth, sh = stageWrap.clientHeight, tw = tooltipEl.offsetWidth || 280, th = tooltipEl.offsetHeight || 96;
       tooltipEl.style.left = (pos.x + 16 + tw > sw ? Math.max(10, pos.x - tw - 14) : Math.max(10, pos.x + 16)) + 'px';
