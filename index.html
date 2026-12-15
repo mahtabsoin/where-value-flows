@@ -2613,11 +2613,14 @@
       alx += tw + 22;
     });
 
-    // Scatterplot
+    // Scatterplot (Y-axis locked to full 2026->2036 scenario range so bubbles rise smoothly without axis jumps)
     ctx.fillStyle = pal.softFill; ctx.strokeStyle = pal.border; roundRect(scX, scY, scW, scH, 9); ctx.fill(); ctx.stroke();
     const gx0 = scX + 48, gx1 = scX + scW - 22, gy0 = scY + 26, gy1 = scY + scH - 36;
-    const maxPct = Math.max(20, Math.ceil((Math.max(...econ.regions.map(r => r.pctChange)) + 5) / 10) * 10);
-    const minPct = Math.min(0, Math.floor((Math.min(...econ.regions.map(r => r.pctChange)) - 4) / 5) * 5);
+    const econEnd = computeEconomy(state.params, 1.0);
+    const econMid = computeEconomy(state.params, 0.5);
+    const allPcts = [...econEnd.regions, ...econMid.regions, ...econ.regions].map(r => r.pctChange);
+    const maxPct = Math.max(20, Math.ceil((Math.max(...allPcts) + 4) / 10) * 10);
+    const minPct = Math.min(0, Math.floor((Math.min(...allPcts) - 2) / 5) * 5);
 
     ctx.strokeStyle = pal.gridLine;
     for (let i = 0; i <= 4; i++) {
